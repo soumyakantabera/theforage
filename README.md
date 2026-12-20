@@ -18,23 +18,23 @@ Start with [About](#about) for context, then pick a program below. [Repository s
 
 | Area | Program | Tasks |
 |---|---|---|
-| Investment banking | [Bank of America Investment Banking](#bank-of-america-investment-banking) | 6 |
+| <img src="docs/assets/icons/investment-banking.svg" width="20" height="20" align="absmiddle"> Investment banking | [Bank of America Investment Banking](#bank-of-america-investment-banking) | 6 |
 | | [Citi Investment Banking](#citi-investment-banking) | 4 |
 | | [J.P. Morgan Investment Banking](#jp-morgan-investment-banking) | 4 |
-| Quantitative research | [J.P. Morgan Quantitative Research](#jp-morgan-quantitative-research) | 4 |
-| Corporate finance and operations | [Citi Finance](#citi-finance) | 4 |
+| <img src="docs/assets/icons/quantitative-research.svg" width="20" height="20" align="absmiddle"> Quantitative research | [J.P. Morgan Quantitative Research](#jp-morgan-quantitative-research) | 4 |
+| <img src="docs/assets/icons/corporate-finance.svg" width="20" height="20" align="absmiddle"> Corporate finance and operations | [Citi Finance](#citi-finance) | 4 |
 | | [Citi Treasury and Trade Solutions](#citi-treasury-and-trade-solutions) | 4 |
 | | [Goldman Sachs PWM Operations](#goldman-sachs-pwm-operations) | 2 |
 | | [Goldman Sachs Operations](#goldman-sachs-operations) | 2 |
-| Risk and credit | [Goldman Sachs Risk](#goldman-sachs-risk) | 2 |
+| <img src="docs/assets/icons/risk-and-credit.svg" width="20" height="20" align="absmiddle"> Risk and credit | [Goldman Sachs Risk](#goldman-sachs-risk) | 2 |
 | | [Standard Chartered Credit Analyst](#standard-chartered-credit-analyst) | 2 |
-| Consulting and advisory | [BCG Strategy Consulting](#bcg-strategy-consulting) | 6 |
+| <img src="docs/assets/icons/consulting-and-advisory.svg" width="20" height="20" align="absmiddle"> Consulting and advisory | [BCG Strategy Consulting](#bcg-strategy-consulting) | 6 |
 | | [KPMG Advisory](#kpmg-advisory) | 4 |
-| Forensic investigation | [EY Forensic and Integrity Services](#ey-forensic-and-integrity-services) | 4 |
+| <img src="docs/assets/icons/forensic-investigation.svg" width="20" height="20" align="absmiddle"> Forensic investigation | [EY Forensic and Integrity Services](#ey-forensic-and-integrity-services) | 4 |
 
 ## Bank of America Investment Banking
 
-![firm: Bank of America](https://img.shields.io/badge/firm-Bank_of_America-E31837?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
+<img src="docs/assets/icons/investment-banking.svg" width="20" height="20" align="absmiddle"> ![firm: Bank of America](https://img.shields.io/badge/firm-Bank_of_America-E31837?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
 
 The case puts me on a deal team supporting a managing director and a vice president at Bank of America. The client is Webflix, a fictional streaming company, and the question is whether Nintendo is the right acquisition to move it into interactive entertainment and deepen its presence in Asia-Pacific. The work follows a pitch from first analysis to the outreach call.
 
@@ -55,7 +55,7 @@ The DCF gives Nintendo an implied enterprise value of $69.56 billion and an impl
 
 ## Citi Investment Banking
 
-![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/investment-banking.svg" width="20" height="20" align="absmiddle"> ![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The case asks for the workflow an analyst follows when a bank evaluates an acquisition target. The target is Best Buy (NYSE: BBY), and each task builds on the one before it, from a one-page profile to an investment thesis.
 
@@ -74,7 +74,7 @@ Peers trade at a mean EV/EBITDA of 13.9x and a median of 11.5x, while Best Buy t
 
 ## J.P. Morgan Investment Banking
 
-![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/investment-banking.svg" width="20" height="20" align="absmiddle"> ![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The scenario is a sell-side to buy-side advisory job. WorldWide Brewing Co. wants to acquire a Hong Kong beverage company, and I work as the analyst on J.P. Morgan's M&A team through the full deal sequence.
 
@@ -104,7 +104,7 @@ The recommendation is a binding offer at $738.5mm enterprise value. It reflects 
 
 ## J.P. Morgan Quantitative Research
 
-![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Quantitative research](https://img.shields.io/badge/area-Quantitative_research-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/quantitative-research.svg" width="20" height="20" align="absmiddle"> ![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Quantitative research](https://img.shields.io/badge/area-Quantitative_research-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 This program is the only one built in code. The four folders cover commodity pricing and credit modelling in Python, using the simulation's sample datasets.
 
@@ -123,7 +123,7 @@ The gas price model reaches an R² of about 0.95 and shows an upward trend of ro
 
 ## Citi Finance
 
-![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Corporate finance](https://img.shields.io/badge/area-Corporate_finance-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/corporate-finance.svg" width="20" height="20" align="absmiddle"> ![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Corporate finance](https://img.shields.io/badge/area-Corporate_finance-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 Four work streams from a bank's finance function, each aimed at a different senior reader. The inputs are Excel worksheets, PDFs and draft slide packs, and the outputs are emails and decks.
 
@@ -148,7 +148,7 @@ On Omicron, the spending index fell to about 73 in the spring 2020 lockdown but 
 
 ## Citi Treasury and Trade Solutions
 
-![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Treasury and trade](https://img.shields.io/badge/area-Treasury_and_trade-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/corporate-finance.svg" width="20" height="20" align="absmiddle"> ![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Treasury and trade](https://img.shields.io/badge/area-Treasury_and_trade-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The case follows one client, Joe, who runs a growing multi-location food franchise and has outgrown his expense management. Citi sees a chance to offer a commercial card, and the four tasks move from the first client conversation to leadership sign-off.
 
@@ -167,7 +167,7 @@ The data shows that a small number of clients account for a large share of spend
 
 ## Goldman Sachs PWM Operations
 
-![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
+<img src="docs/assets/icons/corporate-finance.svg" width="20" height="20" align="absmiddle"> ![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 Two exercises from the role of an operations analyst in Private Wealth Management, focused on transactions, operational efficiency and client service. The folder is named `goldman-sachs-controllers`, but it holds this program.
 
@@ -184,7 +184,7 @@ The transaction plan leaves a net position of $1,635, with 47 transactions verif
 
 ## Goldman Sachs Operations
 
-![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
+<img src="docs/assets/icons/corporate-finance.svg" width="20" height="20" align="absmiddle"> ![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 This program covers two areas of the firm: the Controllers division, which owns budgeting and financial reporting, and Asset and Wealth Management, where fund valuation matters.
 
@@ -201,7 +201,7 @@ The budget balances at $15,450 of income and expenses. The fund has a NAV of $12
 
 ## Goldman Sachs Risk
 
-![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Risk](https://img.shields.io/badge/area-Risk-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
+<img src="docs/assets/icons/risk-and-credit.svg" width="20" height="20" align="absmiddle"> ![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Risk](https://img.shields.io/badge/area-Risk-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 Risk identification and scoring, first on everyday situations and then on individual borrowers.
 
@@ -225,7 +225,7 @@ Savings and credit score carry the highest weights at 0.25 each. Small gains in 
 
 ## Standard Chartered Credit Analyst
 
-![firm: Standard Chartered](https://img.shields.io/badge/firm-Standard_Chartered-0473EA?style=flat-square) ![area: Credit](https://img.shields.io/badge/area-Credit-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
+<img src="docs/assets/icons/risk-and-credit.svg" width="20" height="20" align="absmiddle"> ![firm: Standard Chartered](https://img.shields.io/badge/firm-Standard_Chartered-0473EA?style=flat-square) ![area: Credit](https://img.shields.io/badge/area-Credit-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 A credit review of Green Solutions Manufacturing Ltd, a reusable cup and bottle maker, from financial statements to a short video summary.
 
@@ -242,7 +242,7 @@ The deliverables are a ratio workbook, two written reports and three video scrip
 
 ## BCG Strategy Consulting
 
-![firm: BCG](https://img.shields.io/badge/firm-BCG-29BA74?style=flat-square) ![area: Strategy consulting](https://img.shields.io/badge/area-Strategy_consulting-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
+<img src="docs/assets/icons/consulting-and-advisory.svg" width="20" height="20" align="absmiddle"> ![firm: BCG](https://img.shields.io/badge/firm-BCG-29BA74?style=flat-square) ![area: Strategy consulting](https://img.shields.io/badge/area-Strategy_consulting-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
 
 A full consulting engagement for BeyondTech, a fictional premium electronics maker. The question is whether it should offer installment financing on its flagship devices, and if so on what terms, for which customers and with what rollout.
 
@@ -273,7 +273,7 @@ The roadmap starts with a three-month pilot on two or three flagship products, t
 
 ## KPMG Advisory
 
-![firm: KPMG](https://img.shields.io/badge/firm-KPMG-00338D?style=flat-square) ![area: Advisory](https://img.shields.io/badge/area-Advisory-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/consulting-and-advisory.svg" width="20" height="20" align="absmiddle"> ![firm: KPMG](https://img.shields.io/badge/firm-KPMG-00338D?style=flat-square) ![area: Advisory](https://img.shields.io/badge/area-Advisory-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The client is Healthy Co, an urgent care network with 25 facilities, about 10,000 patients a month and 3,000 staff. Leadership has one problem: patients wait too long. The work follows the KPMG CREATE framework.
 
@@ -302,7 +302,7 @@ The deck includes a 90-day implementation roadmap. The 15 initiatives range from
 
 ## EY Forensic and Integrity Services
 
-![firm: EY](https://img.shields.io/badge/firm-EY-2E2E38?style=flat-square) ![area: Forensic investigation](https://img.shields.io/badge/area-Forensic_investigation-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
+<img src="docs/assets/icons/forensic-investigation.svg" width="20" height="20" align="absmiddle"> ![firm: EY](https://img.shields.io/badge/firm-EY-2E2E38?style=flat-square) ![area: Forensic investigation](https://img.shields.io/badge/area-Forensic_investigation-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 A fraud investigation at ABC Group, run from the role of a junior forensic analyst. It starts with an anonymous complaint and ends with a briefing for a team in another country.
 
@@ -349,4 +349,4 @@ Together these tie the complaints, the lifestyle evidence and the documents into
 └── standard-chartered-credit-analyst/
 ```
 
-Each folder's README was written for its original repo, so its file-tree diagram may show the old repo name as the root. The input files belong to The Forage and the companies that supplied them. The repository is released under the MIT license.
+Each folder's README was written for its original repo, so its file-tree diagram may show the old repo name as the root.
