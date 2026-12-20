@@ -4,6 +4,14 @@
 
 This repository collects my work from 13 job simulations on The Forage, completed in April and May 2026 and previously kept as 13 separate repos. The programs come from JPMorgan, Goldman Sachs, Citi, Bank of America, Standard Chartered, BCG, KPMG and EY, and together they cover investment banking, quantitative research, credit and operational risk, corporate finance, strategy consulting, advisory work and forensic investigation. This page summarizes each program: what the case was, how I worked through it and what came out. Each summary ends with a link to the folder's own README, which has the full task-by-task write-up, the input files and the outputs. Every client, dataset and figure belongs to the simulation, so none of it is real client work and none of it should drive real decisions.
 
+## About
+
+This repository is a single home for 13 job simulations I completed on The Forage in April and May 2026. Each program put me in a junior role at a bank, consultancy or audit firm and gave me a case to work through in tasks, with templates, datasets and a brief for every step. I originally kept each one in its own repository and merged them here so the work can be read in one place.
+
+Each program has its own folder with a README that walks through the tasks, the inputs I was given and what I produced. The deliverables are Excel models, Word documents, PowerPoint decks, PDFs and a few Python scripts. This page sits above those folders: read a summary here, then follow its link to the full write-up.
+
+Everything in the case material is fictional or simulated, including the clients, datasets and figures. The work is a record of what I practiced and is not advice or real client work. Two folder names do not match their contents: `goldman-sachs-controllers` holds the Goldman Sachs PWM Operations program, and the Controllers budget exercise is in `goldman-sachs-operations`. I kept the original names so links to the old repositories still map across. The code and documents in this repository are released under the MIT license in `LICENSE`.
+
 ## Contents
 
 | Area | Program | Tasks |
