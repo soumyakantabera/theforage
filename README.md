@@ -14,6 +14,8 @@ Everything in the case material is fictional or simulated, including the clients
 
 ## Contents
 
+Start with [About](#about) for context, then pick a program below. [Repository structure](#repository-structure) is at the end.
+
 | Area | Program | Tasks |
 |---|---|---|
 | Investment banking | [Bank of America Investment Banking](#bank-of-america-investment-banking) | 6 |
