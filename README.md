@@ -1,5 +1,7 @@
 # The Forage virtual experiences: finance, consulting and risk portfolio
 
+![programs: 13](https://img.shields.io/badge/programs-13-2ea44f?style=flat-square) ![firms: 8](https://img.shields.io/badge/firms-8-0969da?style=flat-square) ![tasks: 48](https://img.shields.io/badge/tasks-48-8250df?style=flat-square) ![completed: Apr-May 2026](https://img.shields.io/badge/completed-Apr--May_2026-57606a?style=flat-square) [![license: MIT](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE) ![content: simulated](https://img.shields.io/badge/content-simulated-d29922?style=flat-square)
+
 This repository collects my work from 13 job simulations on The Forage, completed in April and May 2026 and previously kept as 13 separate repos. The programs come from JPMorgan, Goldman Sachs, Citi, Bank of America, Standard Chartered, BCG, KPMG and EY, and together they cover investment banking, quantitative research, credit and operational risk, corporate finance, strategy consulting, advisory work and forensic investigation. This page summarizes each program: what the case was, how I worked through it and what came out. Each summary ends with a link to the folder's own README, which has the full task-by-task write-up, the input files and the outputs. Every client, dataset and figure belongs to the simulation, so none of it is real client work and none of it should drive real decisions.
 
 ## Contents
@@ -22,6 +24,8 @@ This repository collects my work from 13 job simulations on The Forage, complete
 
 ## Bank of America Investment Banking
 
+![firm: Bank of America](https://img.shields.io/badge/firm-Bank_of_America-E31837?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
+
 The case puts me on a deal team supporting a managing director and a vice president at Bank of America. The client is Webflix, a fictional streaming company, and the question is whether Nintendo is the right acquisition to move it into interactive entertainment and deepen its presence in Asia-Pacific. The work follows a pitch from first analysis to the outreach call.
 
 ### Process
@@ -37,9 +41,11 @@ The case puts me on a deal team supporting a managing director and a vice presid
 
 The DCF gives Nintendo an implied enterprise value of $69.56 billion and an implied equity value of $78.71 billion, with a sensitivity range of $62 billion to $82 billion. The strategic argument rests on four points: a larger addressable market beyond passive streaming, a strong Japan and Asia-Pacific base, a mix of hardware, software and intellectual property, and franchises such as Mario, Pokémon and Zelda.
 
-Full write-up: [`bofa-investment-banking/README.md`](bofa-investment-banking/README.md)
+[![Full write-up: bofa-investment-banking/README.md](https://img.shields.io/badge/Full_write--up-bofa--investment--banking/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](bofa-investment-banking/README.md)
 
 ## Citi Investment Banking
+
+![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The case asks for the workflow an analyst follows when a bank evaluates an acquisition target. The target is Best Buy (NYSE: BBY), and each task builds on the one before it, from a one-page profile to an investment thesis.
 
@@ -54,9 +60,11 @@ The case asks for the workflow an analyst follows when a bank evaluates an acqui
 
 Peers trade at a mean EV/EBITDA of 13.9x and a median of 11.5x, while Best Buy trades at about 5.75x, a discount of roughly 50%. The thesis ties a possible re-rating to the Totaltech membership program, omnichannel growth and operating leverage. Management's raised FY25 targets are $53.5 billion to $56.5 billion in revenue and a 6.3% to 6.8% non-GAAP operating margin.
 
-Full write-up: [`citi-investment-banking/README.md`](citi-investment-banking/README.md)
+[![Full write-up: citi-investment-banking/README.md](https://img.shields.io/badge/Full_write--up-citi--investment--banking/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](citi-investment-banking/README.md)
 
 ## J.P. Morgan Investment Banking
+
+![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Investment banking](https://img.shields.io/badge/area-Investment_banking-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The scenario is a sell-side to buy-side advisory job. WorldWide Brewing Co. wants to acquire a Hong Kong beverage company, and I work as the analyst on J.P. Morgan's M&A team through the full deal sequence.
 
@@ -82,9 +90,11 @@ Three of the five targets went forward: HappyHour Co., Spirit Bay and Bevy's Dir
 
 The recommendation is a binding offer at $738.5mm enterprise value. It reflects the fire's impact on earnings and still sits 13.6% above the competing bid.
 
-Full write-up: [`jpmorgan-investment-banking/README.md`](jpmorgan-investment-banking/README.md)
+[![Full write-up: jpmorgan-investment-banking/README.md](https://img.shields.io/badge/Full_write--up-jpmorgan--investment--banking/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](jpmorgan-investment-banking/README.md)
 
 ## J.P. Morgan Quantitative Research
+
+![firm: J.P. Morgan](https://img.shields.io/badge/firm-J.P._Morgan-5B4B3A?style=flat-square) ![area: Quantitative research](https://img.shields.io/badge/area-Quantitative_research-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 This program is the only one built in code. The four folders cover commodity pricing and credit modelling in Python, using the simulation's sample datasets.
 
@@ -99,9 +109,11 @@ This program is the only one built in code. The four folders cover commodity pri
 
 The gas price model reaches an R² of about 0.95 and shows an upward trend of roughly $0.54 a year with clear winter and summer seasonality. The storage model values a single summer-to-winter cycle at about $6,200, a multi-date strategy at about $10,832 and a short-term 2024 cycle at about $12,120. In the FICO buckets the best rating has a 2.1% default rate and the worst 66.1%. The model fits the sample data very closely, which on real data would call for checks on overfitting and target leakage.
 
-Full write-up: [`jpmorgan-quantitative-research/README.md`](jpmorgan-quantitative-research/README.md)
+[![Full write-up: jpmorgan-quantitative-research/README.md](https://img.shields.io/badge/Full_write--up-jpmorgan--quantitative--research/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](jpmorgan-quantitative-research/README.md)
 
 ## Citi Finance
+
+![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Corporate finance](https://img.shields.io/badge/area-Corporate_finance-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 Four work streams from a bank's finance function, each aimed at a different senior reader. The inputs are Excel worksheets, PDFs and draft slide packs, and the outputs are emails and decks.
 
@@ -122,9 +134,11 @@ All four units applied a 25% risk weight to card loans instead of 100%, which un
 
 On Omicron, the spending index fell to about 73 in the spring 2020 lockdown but was about 109 in November and December 2021, so consumers had adapted and a repeat of 2020 looked unlikely. In the liquidity analysis, Entity 2 breached its management action trigger in February 2023 with a surplus of −$13.2m, after cumulative loan growth of about 60% since January. That needs escalation to the CFO within 24 hours.
 
-Full write-up: [`citi-finance/README.md`](citi-finance/README.md)
+[![Full write-up: citi-finance/README.md](https://img.shields.io/badge/Full_write--up-citi--finance/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](citi-finance/README.md)
 
 ## Citi Treasury and Trade Solutions
+
+![firm: Citi](https://img.shields.io/badge/firm-Citi-056DAE?style=flat-square) ![area: Treasury and trade](https://img.shields.io/badge/area-Treasury_and_trade-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The case follows one client, Joe, who runs a growing multi-location food franchise and has outgrown his expense management. Citi sees a chance to offer a commercial card, and the four tasks move from the first client conversation to leadership sign-off.
 
@@ -139,9 +153,11 @@ The case follows one client, Joe, who runs a growing multi-location food franchi
 
 The data shows that a small number of clients account for a large share of spend, which is a concentration risk. Virtual card transactions are fewer but have a higher average value and a better fee yield, spend peaks in certain months, and Citi's foreign transaction pricing trails at least one competitor.
 
-Full write-up: [`citi-services/README.md`](citi-services/README.md)
+[![Full write-up: citi-services/README.md](https://img.shields.io/badge/Full_write--up-citi--services/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](citi-services/README.md)
 
 ## Goldman Sachs PWM Operations
+
+![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 Two exercises from the role of an operations analyst in Private Wealth Management, focused on transactions, operational efficiency and client service. The folder is named `goldman-sachs-controllers`, but it holds this program.
 
@@ -154,9 +170,11 @@ Two exercises from the role of an operations analyst in Private Wealth Managemen
 
 The transaction plan leaves a net position of $1,635, with 47 transactions verified at 100% accuracy and about $420 a year saved on subscriptions. The trade fail report covers three issues: a $700k buy held for funds, several buys worth over $5M stalled by compliance and approval holds, and a $2.2M sell waiting on documentation. It ends with a proposed Alternative Asset Transaction Protocol, with 72-hour liquidity forecasting, standard checklists for art and collectibles and fast-track lanes across Compliance, Treasury and Settlements.
 
-Full write-up: [`goldman-sachs-controllers/README.md`](goldman-sachs-controllers/README.md)
+[![Full write-up: goldman-sachs-controllers/README.md](https://img.shields.io/badge/Full_write--up-goldman--sachs--controllers/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](goldman-sachs-controllers/README.md)
 
 ## Goldman Sachs Operations
+
+![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Operations](https://img.shields.io/badge/area-Operations-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 This program covers two areas of the firm: the Controllers division, which owns budgeting and financial reporting, and Asset and Wealth Management, where fund valuation matters.
 
@@ -169,9 +187,11 @@ This program covers two areas of the firm: the Controllers division, which owns 
 
 The budget balances at $15,450 of income and expenses. The fund has a NAV of $12,121 for Class A and $11,469 for Class C.
 
-Full write-up: [`goldman-sachs-operations/README.md`](goldman-sachs-operations/README.md)
+[![Full write-up: goldman-sachs-operations/README.md](https://img.shields.io/badge/Full_write--up-goldman--sachs--operations/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](goldman-sachs-operations/README.md)
 
 ## Goldman Sachs Risk
+
+![firm: Goldman Sachs](https://img.shields.io/badge/firm-Goldman_Sachs-6E9BC5?style=flat-square) ![area: Risk](https://img.shields.io/badge/area-Risk-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 Risk identification and scoring, first on everyday situations and then on individual borrowers.
 
@@ -191,9 +211,11 @@ Risk identification and scoring, first on everyday situations and then on indivi
 
 Savings and credit score carry the highest weights at 0.25 each. Small gains in savings or late-payment history can move a borrower from High to Moderate.
 
-Full write-up: [`goldman-sachs-risk/README.md`](goldman-sachs-risk/README.md)
+[![Full write-up: goldman-sachs-risk/README.md](https://img.shields.io/badge/Full_write--up-goldman--sachs--risk/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](goldman-sachs-risk/README.md)
 
 ## Standard Chartered Credit Analyst
+
+![firm: Standard Chartered](https://img.shields.io/badge/firm-Standard_Chartered-0473EA?style=flat-square) ![area: Credit](https://img.shields.io/badge/area-Credit-57606a?style=flat-square) ![tasks: 2](https://img.shields.io/badge/tasks-2-8250df?style=flat-square)
 
 A credit review of Green Solutions Manufacturing Ltd, a reusable cup and bottle maker, from financial statements to a short video summary.
 
@@ -206,9 +228,11 @@ A credit review of Green Solutions Manufacturing Ltd, a reusable cup and bottle 
 
 The deliverables are a ratio workbook, two written reports and three video scripts. The README does not state numeric ratio results, so see the reports in the folder for the findings.
 
-Full write-up: [`standard-chartered-credit-analyst/README.md`](standard-chartered-credit-analyst/README.md)
+[![Full write-up: standard-chartered-credit-analyst/README.md](https://img.shields.io/badge/Full_write--up-standard--chartered--credit--analyst/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](standard-chartered-credit-analyst/README.md)
 
 ## BCG Strategy Consulting
+
+![firm: BCG](https://img.shields.io/badge/firm-BCG-29BA74?style=flat-square) ![area: Strategy consulting](https://img.shields.io/badge/area-Strategy_consulting-57606a?style=flat-square) ![tasks: 6](https://img.shields.io/badge/tasks-6-8250df?style=flat-square)
 
 A full consulting engagement for BeyondTech, a fictional premium electronics maker. The question is whether it should offer installment financing on its flagship devices, and if so on what terms, for which customers and with what rollout.
 
@@ -235,9 +259,11 @@ The recommendation is a 0% APR, 18 to 24 month plan on devices of $800 and up, a
 
 The roadmap starts with a three-month pilot on two or three flagship products, then a full launch with A/B tests on term length and a bad debt target below 2%.
 
-Full write-up: [`bcg-strategy-consulting/README.md`](bcg-strategy-consulting/README.md)
+[![Full write-up: bcg-strategy-consulting/README.md](https://img.shields.io/badge/Full_write--up-bcg--strategy--consulting/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](bcg-strategy-consulting/README.md)
 
 ## KPMG Advisory
+
+![firm: KPMG](https://img.shields.io/badge/firm-KPMG-00338D?style=flat-square) ![area: Advisory](https://img.shields.io/badge/area-Advisory-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 The client is Healthy Co, an urgent care network with 25 facilities, about 10,000 patients a month and 3,000 staff. Leadership has one problem: patients wait too long. The work follows the KPMG CREATE framework.
 
@@ -262,9 +288,11 @@ The client is Healthy Co, an urgent care network with 25 facilities, about 10,00
 
 The deck includes a 90-day implementation roadmap. The 15 initiatives range from quick wins such as pre-arrival check-in and a fast-track lane to longer projects such as an AI triage chatbot.
 
-Full write-up: [`kpmg-advisory/README.md`](kpmg-advisory/README.md)
+[![Full write-up: kpmg-advisory/README.md](https://img.shields.io/badge/Full_write--up-kpmg--advisory/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](kpmg-advisory/README.md)
 
 ## EY Forensic and Integrity Services
+
+![firm: EY](https://img.shields.io/badge/firm-EY-2E2E38?style=flat-square) ![area: Forensic investigation](https://img.shields.io/badge/area-Forensic_investigation-57606a?style=flat-square) ![tasks: 4](https://img.shields.io/badge/tasks-4-8250df?style=flat-square)
 
 A fraud investigation at ABC Group, run from the role of a junior forensic analyst. It starts with an anonymous complaint and ends with a briefing for a team in another country.
 
@@ -287,7 +315,7 @@ The crossword was solved in full, and the complaint note extracted four key issu
 
 Together these tie the complaints, the lifestyle evidence and the documents into one case.
 
-Full write-up: [`ey-forensic-and-integrity-services/README.md`](ey-forensic-and-integrity-services/README.md)
+[![Full write-up: ey-forensic-and-integrity-services/README.md](https://img.shields.io/badge/Full_write--up-ey--forensic--and--integrity--services/README.md-0969da?style=flat-square&logo=readme&logoColor=white)](ey-forensic-and-integrity-services/README.md)
 
 ## Repository structure
 
