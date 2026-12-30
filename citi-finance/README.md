@@ -1,332 +1,85 @@
-# Citi Finance Virtual Experience Simulation
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_citi_fin_mobile.svg"><img src="../images/banner_citi_fin.svg" width="100%" alt="Citi Finance: Capital, liquidity and results reporting Unit D has a capital ratio of 4.3%, not 10.0%. Capital ratio after my check, %: Unit A 13.5, Unit B 22.4, Unit C 7.8, Unit D 4.3. The minimum is 10.5%."></picture></h1>
 
-Program: Citi Finance Virtual Experience Program, Tasks 1 to 4
-Date: May 2026
-Core Skills: Balance sheet trends and KPI analysis · Validation of RWA calculations · Impact of Omicron on credit card sales · Limits monitoring and deposits tracking
-Additional Skills: Fact-Finding · Data Analysis · Communication · Presentation · Banking Regulation · Professional Judgment · Commercial Awareness
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask1_Annual_Operating_Plan%2Foutputs%2FCiti_KPI_Summary_Using_Draft_Template.pptx"><img src="../images/button_powerpoint_results_of_the_year.svg" height="42" alt="Results of the year (PowerPoint)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask2_RWA_Verification%2Foutputs%2FTask2_Email_to_Manager_RWA_Verification.docx"><img src="../images/button_word_capital_check.svg" height="42" alt="Capital check (Word)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask3_Omicron_Impact%2Foutputs%2FTask3_Omicron_Impact_Using_Draft_Template_with_Graphs.pptx"><img src="../images/button_powerpoint_card_spending.svg" height="42" alt="Card spending (PowerPoint)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask4_EWT_MAT_Report%2Foutputs%2FTask4_EWT_MAT_Report.pptx"><img src="../images/button_powerpoint_liquidity_report.svg" height="42" alt="Liquidity report (PowerPoint)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-## Table of contents
+Four small jobs from the finance team of a bank. Each one ends with a page for a manager: what happened, what is wrong and who has to know.
 
-1. [Program overview](#program-overview)
-2. [Task 1: Annual operating plan & KPI summary](#task-1-annual-operating-plan--kpi-summary)
-3. [Task 2: RWA verification](#task-2-rwa-verification)
-4. [Task 3: Omicron impact on credit card sales](#task-3-omicron-impact-on-credit-card-sales)
-5. [Task 4: Limits monitoring & deposits tracking](#task-4-limits-monitoring--deposits-tracking)
-6. [Skills used](#skills-used)
-7. [Repository structure](#repository-structure)
-8. [Conclusion](#conclusion)
+Revenue grew but profit fell, two units do not have enough capital, Omicron did not stop people from spending, and one entity has a liquidity problem.
 
-## Program overview
+<picture><source media="(max-width: 640px)" srcset="../images/chart_citi_fin_mobile.svg"><img src="../images/chart_citi_fin.svg" width="100%" alt="Liquidity surplus by entity. Deposits minus loans in $m, from 31 December 2022 to 28 February 2023. Entity 1 falls from 30.0 to -19.1. Entity 2 falls from 65.0 to 32.4 and stays above zero. Below zero is a formal breach. It starts on 15 February and ends the period at -$19.1m."></picture>
 
-The Citi Finance Virtual Experience Simulation reproduces four work streams from Citi's Finance function. Participants work with realistic datasets, templates and regulatory frameworks to produce what a junior finance analyst would produce on the job.
+## What I did
 
-The four tasks move progressively through the finance value chain:
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_fin_1_mobile.svg"><img src="../images/task_citi_fin_1.svg" width="100%" alt="Task 1. Results of the year. Revenue up 6%, net income down 21%."></picture>
 
-| Task | Focus Area | Business Stakeholder |
-|------|-----------|----------------------|
-| 1 | Annual Operating Plan & year-end KPI reporting | Senior Management / CFO |
-| 2 | Regulatory capital (RWA) verification | Risk & Compliance / Manager |
-| 3 | Macro-economic impact assessment (COVID/Omicron) | Strategy & Planning |
-| 4 | Liquidity risk monitoring & trigger escalation | Country Treasurer & CFO |
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask1_Annual_Operating_Plan%2Foutputs%2FCiti_KPI_Summary_Using_Draft_Template.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="Task1_Annual_Operating_Plan/outputs/Citi_KPI_Summary_Using_Draft_Template.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-Each task involves ingesting raw input files (Excel worksheets, PDFs, PowerPoint draft packs), performing quantitative analysis, and producing a deliverable for a senior audience: an email, a slide deck or both.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_fin_2_mobile.svg"><img src="../images/task_citi_fin_2.svg" width="100%" alt="Task 2. Check the capital ratios. All four units used 25% instead of 100% for card loans."></picture>
 
-## Task 1: Annual operating plan & KPI summary
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask2_RWA_Verification%2Foutputs%2FTask2_Email_to_Manager_RWA_Verification.docx"><img src="../images/button_view_word_word.svg" height="37" alt="Word: view online"></a> <a href="Task2_RWA_Verification/outputs/Task2_Email_to_Manager_RWA_Verification.docx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Word"></a>
 
-### Background
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_fin_3_mobile.svg"><img src="../images/task_citi_fin_3.svg" width="100%" alt="Task 3. Omicron and card spending. Spending was 14% above February 2020 in December 2021."></picture>
 
-At the close of every financial year, Citi's Finance team consolidates performance data from all operating units into an Annual Operating Plan (AOP) briefing for senior management. This summary communicates year-over-year movements across the four income statement lines (Revenues, Operating Expenses, Cost of Credit and Net Income) and attributes drivers at both the group and business-unit level.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask3_Omicron_Impact%2Foutputs%2FTask3_Omicron_Impact_Using_Draft_Template_with_Graphs.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="Task3_Omicron_Impact/outputs/Task3_Omicron_Impact_Using_Draft_Template_with_Graphs.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-For this task, the input data comprised:
-- `YE'22.xls`: Year-end 2022 financial results across ICG, PBWM, Legacy Franchises, and Corp/Other.
-- `Summary from FP&A teams.docx.pdf`: Narrative context from each business unit's FP&A team.
-- `Finance - Task 1 - Draft Slide Pack.pptx`: A partially completed management template to populate.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_fin_4_mobile.svg"><img src="../images/task_citi_fin_4.svg" width="100%" alt="Task 4. Watch the liquidity. One entity has more loans than deposits, for ten days in a row."></picture>
 
-### What was done
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask4_EWT_MAT_Report%2Foutputs%2FTask4_EWT_MAT_Report.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="Task4_EWT_MAT_Report/outputs/Task4_EWT_MAT_Report.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-finance%2FTask4_EWT_MAT_Report%2Finputs%2FTask%25204-Data.xlsx"><img src="../images/button_view_excel_data.svg" height="37" alt="Data: Excel, view online"></a> <a href="Task4_EWT_MAT_Report/inputs/Task%204-Data.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Data"></a>
 
-The raw XLS data was cleaned, reconciled across units, and mapped to the four KPI lines. Year-over-year percentage changes were calculated, and each movement was attributed to a specific business or macro driver (e.g., rising interest rates, credit loss reserve builds, transformation programme costs). The completed KPI table was formatted into the management slide template with colour-coded indicators and concise commentary.
+## The capital check
 
-### Results
+The rule says that capital must be at least 10.5% of the risky assets. Units C and D were already under it, and the correct numbers are worse:
 
-#### Group-level KPI summary (2021 actual vs. 2022 estimate)
+<picture><source media="(max-width: 640px)" srcset="../images/table_citi_fin_1_mobile.svg"><img src="../images/table_citi_fin_1.svg" width="100%" alt="Unit, They said, I calculated, Enough capital?; A, 14.23%, 13.51%, Yes; B, 25.21%, 22.39%, Yes; C, 8.20%, 7.79%, No; D, 9.99%, 4.32%, No"></picture>
 
-| KPI | 2021 Actual | 2022 Estimate | YoY Change | Primary Driver |
-|-----|-------------|---------------|------------|----------------|
-| Total Revenues | $17,017m | $18,006m | +6% | Higher Net Interest Income from rate hikes; TTS and Fixed Income strength |
-| Operating Expenses | $13,500m | $13,000m | -4% | Savings from legacy franchise exits partially offset by ongoing transformation costs |
-| Cost of Credit | −$500m | +$1,845m | NM | PBWM allowance build for cards growth + deteriorating macro outlook |
-| Net Income | $3,200m | $2,500m | −21% | Cost of Credit swing more than offset revenue growth |
+Unit D needs a separate check. It reported $200m of risky assets, and I get $462.5m. The wrong percentage on cards does not explain this, so the unit has to explain it.
 
-#### Performance by operating Unit
+## The results of the year
 
-- Institutional Clients Group (ICG): Revenue grew +3% on the back of strong Fixed Income and Treasury & Trade Solutions (TTS) activity. However, Net Income fell −18% as higher Cost of Credit and increased compensation expenses eroded gains. Markets volatility drove episodic revenue swings throughout the year.
+<picture><source media="(max-width: 640px)" srcset="../images/table_citi_fin_2_mobile.svg"><img src="../images/table_citi_fin_2.svg" width="100%" alt="$m, 2021, 2022, Change; Revenue, 17,017, 18,006, +6%; Operating costs, 13,532, 12,985, -4%; Cost of credit, -465, 1,845, much higher; Net income, 3,173, 2,513, -21%"></picture>
 
-- Personal Banking & Wealth Management (PBWM): Revenues rose +5%, reflecting strong card acquisition and higher spend volumes. Despite this top-line momentum, Net Income collapsed −93% year-over-year. This was almost entirely due to a large Allowance for Credit Losses (ACL) build required as the credit card portfolio scaled rapidly and macroeconomic conditions signalled future default risk.
+In 2021 the bank released money that it had set aside for bad loans. In 2022 it had to set money aside again, mostly for credit cards. This is the main reason why profit fell.
 
-- Legacy Franchises: Turned around, moving from a net loss of −$616m in 2021 to a small profit of +$72m in 2022, as market exit programmes concluded and drag from non-core operations was eliminated.
+<details>
+<summary><b>Omicron: the charts</b></summary>
+<br>
 
-- Corp/Other: Remained broadly stable, absorbing central transformation programme investment without material deviation from prior year.
+The index is 100 in February 2020. It fell to an average of 56 in April 2020, and it was at 105 in November and 114 in December 2021. Only travel and eating out went down a little, from 96 in October to 88 in December.
 
-### Key takeaway
+[<img src="src/graph1_total_vs_cases.png" width="100%" alt="Total card spending and new Covid cases, 2020 and 2021">](src/graph1_total_vs_cases.png)
 
-The 2022 results have two sides: revenue growth and transformation progress, offset by a large credit reserve build in PBWM. The question for 2023 is whether the ACL build covers future losses or whether more provisions will be needed.
+[<img src="src/graph2_categories.png" width="100%" alt="Card spending in four categories">](src/graph2_categories.png)
 
-> Output: `Task1_Annual_Operating_Plan/outputs/Citi_KPI_Summary_Using_Draft_Template.pptx`
+</details>
 
-## Task 2: RWA verification
+<details>
+<summary><b>Liquidity: what I would do</b></summary>
+<br>
 
-### Background
+1. Tell the Country Treasurer and the CFO about Entity 1 at once, without waiting for the next report.
+2. Slow down new loans there, and call the clients who are taking their deposits out.
+3. Ask for a plan to bring the surplus back above the warning level.
 
-Under Basel III and the Federal Reserve Board (FRB) Standardized Approach, banks must hold a minimum Capital Adequacy Ratio (CAR) of 10.5% (including the capital conservation buffer). This ratio is computed as Total Capital divided by Risk-Weighted Assets (RWA), where each asset class is multiplied by a prescribed risk weight reflecting its credit risk.
+In two months the loans of Entity 1 grew by 60%. On 7 days its deposits fell by more than 3%, and on 6 days its loans grew by more than 5%.
 
-In this task, four operating units (A, B, C, D) each submitted their own RWA calculations and resulting CAR figures. The Finance team was asked to independently verify these calculations against the FRB standardized risk weight schedule and report any discrepancies to management.
+</details>
 
-Input files included:
-- `RWA Info from Operating Units.xlsx`: Each unit's self-reported asset balances, risk weights used, and CAR.
-- `Risk-Weighted Asset Calculation Methodology.docx.pdf`: FRB standardized methodology documentation.
-- `Task 2-Template email.docx`: Template for the manager escalation email.
+## Notes
 
-### What was done
+- **A correction in task 4.** The report and the charts in the folder name Entity 2, with a low of -$13.2m. They compare its deposits with the loans of Entity 1, one row too high. This page is recalculated from the data file: the problem is in Entity 1, and the low is -$19.1m.
 
-Each unit's asset positions were extracted from the spreadsheet and recalculated from scratch using the correct FRB risk weights. Particular attention was paid to the "Loans for Cards" category, which carries a 100% risk weight under FRB standardized rules and which several units had mis-weighted. Recalculated RWAs were used to derive the correct CAR for each unit, then compared against reported figures.
+**Skills:** variance analysis, Basel III capital, liquidity monitoring, reporting to managers<br>
+**Done:** May 2026, on [The Forage](https://www.theforage.com/)
 
-### Risk weights applied (FRB standardized approach)
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Citi.
 
-| Asset Class | Correct Risk Weight | Common Error Observed |
-|-------------|--------------------|-----------------------|
-| Loans for Cards | 100% | Units used 25% |
-| Consumer Mortgages | 55% | Generally correct |
-| Retail Banking | 90% | Generally correct |
-| Unsecured Retail Lending | 100% | Generally correct |
+---
 
-### Verification results
-
-| Unit | Reported RWA | Correct RWA | Reported CAR | Correct CAR | Regulatory Status | Key Issue |
-|------|-------------|-------------|--------------|-------------|-------------------|-----------|
-| A | ~$65m | $74.0m | 14.23% | 13.51% | Compliant | Used 25% RW for cards, RWA understated but CAR still above 10.5% |
-| B | ~$60m | $67.0m | 25.21% | 22.39% | Compliant | Same cards risk weight error, large capital buffer absorbs impact |
-| C | ~$235m | $256.75m | 8.20% | 7.79% | Non-compliant | Cards RW error + underlying CAR already below minimum threshold |
-| D | $200.23m | $462.5m | 9.99% | 4.32% | Non-compliant | Reported RWA cannot be reconciled; massive understatement of credit risk |
-
-### Main findings
-
-1. Systematic methodology error: All four units applied a 25% risk weight to "Loans for Cards" instead of the FRB-mandated 100%. This caused every unit to understate its RWA and overstate its CAR.
-
-2. Unit D, irreconcilable calculation: Unit D reported RWA of $200.23m. Independent recalculation produces $462.5m, a $262m discrepancy that cannot be explained by any valid interpretation of the methodology. The source of this error requires direct escalation and investigation.
-
-3. Regulatory non-compliance of Units C and D: Even before applying the methodology correction, Units C and D were operating close to or below the 10.5% CAR minimum. After correction, both are clearly non-compliant. Units A and B, while also affected by the methodology error, retain sufficient capital buffers to remain compliant under recalculated figures.
-
-### Escalation actions required
-
-- Immediate notification to management and Risk regarding Units C and D.
-- All units to resubmit RWA calculations using the correct 100% weight for cards.
-- Root-cause analysis for Unit D's calculation error to be completed within 5 business days.
-
-> Output: `Task2_RWA_Verification/outputs/Task2_Email_to_Manager_RWA_Verification.docx`
-
-## Task 3: Omicron impact on credit card sales
-
-### Background
-
-In late November 2021, the Omicron variant of COVID-19 emerged globally, triggering immediate concern among financial institutions about a potential repeat of the sharp consumer spending contraction seen during earlier pandemic waves (particularly the initial wave in early 2020 and the Delta wave in mid-2021). Citi's Finance team was asked to assess the likely impact of Omicron on credit card sales volumes heading into 2022.
-
-Input files included:
-- `Task 3-Data.xlsx`: Monthly credit card spending indices (Jan 2020 to Dec 2021) broken down by category, alongside daily new COVID-19 case counts.
-- `Task 3 - Draft Slide Pack Resource.pptx`: Slide template for the analysis presentation.
-
-### What was done
-
-The spending data was analysed as an indexed series (base = Jan 2020 = 100) across four behavioural categories: Social (travel and dining), Delayable (non-essential retail), Staples (groceries and essential goods), and Work-related (commuting, office supplies). Each category was overlaid against COVID-19 case waves to identify correlation patterns and lag effects. The Omicron period (November to December 2021) was isolated for close examination to determine whether the consumer response differed from earlier waves.
-
-Three charts were produced and embedded into the presentation:
-
-| Chart | Description |
-|-------|-------------|
-| `graph1_total_vs_cases.png` | Aggregate spending index vs. new daily COVID cases (2020 to 2021) with wave labels |
-| `graph2_categories.png` | Category-level spending breakdown across all COVID waves |
-| `graph3_omicron_cases.png` | New case counts through May 2022, isolating the Omicron surge |
-
-### Results
-
-#### Historical spending patterns by wave
-
-| Period | Event | Total Spending Index | Key Observation |
-|--------|-------|---------------------|-----------------|
-| Mar to Apr 2020 | Initial lockdown wave | ~73 (−27%) | Sharp broad-based decline; Social category hardest hit (−60%) |
-| Jun to Sep 2020 | First reopening | ~90 to 95 | Gradual recovery; Staples recovered fastest |
-| Jul to Sep 2021 | Delta wave | ~95.5 | Resilience, minimal spending decline despite high case counts |
-| Oct 2021 | Pre-Omicron | ~99.0 | Near-full recovery across all categories |
-| Nov to Dec 2021 | Omicron onset | ~109 (+10%) | Counter-intuitive increase, consumers did not retrench |
-
-#### Category analysis
-
-- Social (Travel & Dining): The most volatile category, fell nearly 60% during the initial 2020 lockdowns. Showed the sharpest recovery curve. By Omicron, this category was growing, not declining.
-- Staples (Groceries & Essential Goods): The most stable category throughout the entire pandemic. Provided a reliable floor for total card volumes at all times.
-- Delayable (Non-essential Retail): Declined meaningfully in 2020 but recovered fully by Q3 2021. No material setback observed during Omicron.
-- Work-related: Followed a recovery path aligned with return-to-office trends; fully recovered by mid-2021.
-
-#### Charts
-
-![Total Spending vs COVID Cases](src/graph1_total_vs_cases.png)
-*Graph 1: Total Credit Card Spending Index vs. New Daily COVID-19 Cases (Jan 2020 to Dec 2021). Wave annotations highlight the initial lockdown, Delta, and Omicron periods.*
-
-![Category Breakdown](src/graph2_categories.png)
-*Graph 2: Spending by Category (Delayable, Social, Staples, Work-related) overlaid against COVID wave periods. Category divergence is most pronounced during the 2020 initial wave.*
-
-![Omicron Cases through May 2022](src/graph3_omicron_cases.png)
-*Graph 3: New COVID-19 Cases (Jan 2020 to May 2022) with the Omicron peak highlighted. The absence of a corresponding spending downturn is the central finding.*
-
-### Conclusion for Task 3
-
-The data strongly indicates that Omicron will have minimal negative impact on 2022 credit card sales volumes. Three structural factors explain this:
-
-1. Consumer behavioural adaptation: After nearly two years of pandemic conditions, cardholders had learned to maintain spending activity even amid rising case counts, particularly once vaccines were widely available.
-2. No new lockdowns: Unlike the 2020 initial wave, the Omicron period did not trigger widespread government-mandated business closures in Citi's key markets.
-3. Positive momentum entering 2022: Spending was already at or above pre-pandemic levels going into the Omicron wave. Any temporary hesitation was short-lived and insufficient to reverse the trend.
-
-Credit card volume projections for 2022 should remain stable-to-growing, with the Social category continuing its recovery trajectory.
-
-> Output: `Task3_Omicron_Impact/outputs/Task3_Omicron_Impact_Using_Draft_Template_with_Graphs.pptx`
-
-## Task 4: Limits monitoring & deposits tracking
-
-### Background
-
-Banks maintain liquidity buffers, the surplus of stable deposits over loan obligations, to ensure they can meet cash outflows under normal and stressed conditions. Citi's Treasury function monitors these buffers daily across all entities using a two-tier alert system:
-
-- Early Warning Trigger (EWT): A threshold that, when breached, signals deteriorating liquidity and requires management attention before the position worsens.
-- Management Action Trigger (MAT): A hard breach requiring immediate escalation to the Country Treasurer and CFO, and formal remediation within a defined timeframe.
-
-In this task, daily deposit and loan position data for January to February 2023 across three entities was analysed to detect all EWT and MAT breaches, and a briefing was prepared for senior leadership.
-
-Input files included:
-- `Task 4-Data.xlsx`: Daily deposit and loan balances for Entities 1, 2, and 3 across Jan to Feb 2023.
-- `Task 4 - Draft Slide Pack - Resource.pptx`: Template for the breach report presentation.
-
-### What was done
-
-Daily surplus (Deposits − Loans) was calculated for each entity across the full 43-business-day window. Four EWT rules were checked on each day: day-on-day deposit decline exceeding 3%, day-on-day loan increase exceeding 5%, cumulative loan growth from January exceeding 50%, and surplus falling below 50% of that entity's historical maximum. MAT was flagged whenever surplus turned negative. A stressed surplus scenario (Deposits −10%, Loans +5% simultaneously) was also applied to assess resilience under an adverse shock. All breaches were charted for the management presentation.
-
-### Results
-
-#### MAT breach (immediate escalation)
-
-| Entity | Date(s) | Minimum Surplus | Status |
-|--------|---------|----------------|--------|
-| Entity 2 | February 2023 (2 days) | −$13.2m | MAT BREACHED: formal escalation required |
-
-Entity 2's surplus turned negative on two separate days in February 2023, meaning loans exceeded deposits. This constitutes a formal Management Action Trigger breach requiring CFO notification within 24 hours and a remediation plan within 10 business days.
-
-#### EWT breaches by Entity and trigger
-
-| Entity | EWT Rule | Days Breached | Maximum Severity | Risk Level |
-|--------|----------|---------------|-----------------|------------|
-| Entity 2 | Deposit drop >3% day-on-day | 8 days | −4.0% in one day | High |
-| Entity 2 | Loan increase >5% day-on-day | 5 days | +8.0% in one day | High |
-| Entity 2 | Cumulative loan growth >50% from January | Ongoing from mid-Feb | +60.1% cumulative | High |
-| Entity 2 | Surplus <50% of historical maximum | Ongoing | Approaches zero | High |
-| Entity 1 | Minor deposit drops | 4 to 5 days | Marginally below −3% | Low to Moderate |
-| Entity 3 | Minor deposit drops | 4 to 5 days | Marginally below −3% | Low to Moderate |
-
-#### Stressed surplus analysis
-
-Under the combined adverse scenario (Deposits −10%, Loans +5%):
-- Entity 2: Liquidity position deteriorates sharply; stressed surplus breaches the MAT line multiple times across February, which shows how fragile its current position is.
-- Entity 1: Manageable under stress, though some data quality gaps were identified in the source file that warrant follow-up.
-- Entity 3: Remains within acceptable limits under the stress scenario; lower risk profile throughout the observation window.
-
-#### Diagram: Daily surplus & stressed surplus
-
-![Surplus Charts](src/surplus_charts.png)
-*Daily surplus (solid line) vs. stressed surplus (dashed line) for all three entities. The MAT threshold ($0) and EWT threshold (50% of historical maximum) are marked. Entity 2 clearly breaches both thresholds in February 2023.*
-
-### Recommendations
-
-1. Immediate: Escalate Entity 2's MAT breach to the Country Treasurer and CFO. Do not wait for the next scheduled reporting cycle.
-2. Short-term (0 to 10 business days): Launch a deposit retention campaign for Entity 2 (e.g., promotional rates, client outreach). Pause or slow new loan origination until the surplus is rebuilt above the EWT threshold.
-3. Medium-term (10 to 30 business days): Deliver a full remediation plan to the CFO detailing how Entity 2 will restore its liquidity buffer and prevent recurrence.
-4. Structural: Investigate data quality issues in Entity 1's source data. Review whether EWT and MAT threshold calibrations remain appropriate given the current interest rate and deposit-flight environment; schedule a formal review for Q2 2023.
-
-> Output: `Task4_EWT_MAT_Report/outputs/Task4_EWT_MAT_Report.pptx`
-
-## Skills used
-
-| Skill Category | How It Was Applied |
-|---------------|-------------------|
-| Balance sheet trends & KPI analysis | Consolidated group and segment YoY income statement movements; attributed drivers to macro, rate, and strategic factors |
-| Validation of RWA calculations | Independently recalculated risk-weighted assets for four units using FRB standardized weights; identified a systematic methodology error and an irreconcilable reporting discrepancy |
-| Impact assessment (Omicron) | Time-series correlation of spending and case data across multiple pandemic waves; forward-looking extrapolation using behavioural and structural factors |
-| Limits monitoring & deposits tracking | Daily EWT/MAT breach detection across three entities over 43 business days; stressed scenario analysis using combined adverse shocks |
-| Fact-Finding | Extracted, cross-referenced, and reconciled data from XLS, PDF, and PPTX source files across all four tasks |
-| Data Analysis | Calculated indices, ratios, percentage changes, risk weights, breach counts, and stressed values |
-| Communication | Produced an executive escalation email (Task 2) and structured management briefings (Tasks 1, 3, 4) |
-| Presentation Skills | Built final deliverables in Citi-formatted PPTX templates with embedded data tables, charts, and commentary |
-| Banking Regulation | Applied Basel III capital adequacy rules (10.5% minimum CAR) and internal policy liquidity thresholds |
-| Professional Judgment | Prioritised Entity 2 for immediate escalation; flagged irreconcilable data rather than accepting reported figures; balanced quantitative findings with commercial narrative |
-| Commercial Awareness | Linked KPI findings to 2023 planning; framed Omicron analysis in terms of business impact; tied liquidity breaches to client-facing and P&L consequences |
-
-## Repository structure
-
-```
-theforage-citi-finance-sim/
-├── README.md                                  ← This file
-├── src/                                       ← Key diagrams referenced in README
-│   ├── graph1_total_vs_cases.png              ← Task 3: Total spending vs. COVID cases
-│   ├── graph2_categories.png                  ← Task 3: Category-level spending breakdown
-│   ├── graph3_omicron_cases.png               ← Task 3: Omicron case counts to May 2022
-│   └── surplus_charts.png                     ← Task 4: Entity surplus & stressed surplus
-│
-├── Task1_Annual_Operating_Plan/
-│   ├── inputs/
-│   │   ├── YE'22.xls                          ← Year-end 2022 financial data
-│   │   ├── Summary from FP&A teams.docx.pdf   ← Business unit narratives
-│   │   └── Finance - Task 1 - Draft Slide Pack.pptx
-│   └── outputs/
-│       └── Citi_KPI_Summary_Using_Draft_Template.pptx  ← Final KPI management deck
-│
-├── Task2_RWA_Verification/
-│   ├── inputs/
-│   │   ├── RWA Info from Operating Units.xlsx ← Self-reported unit data
-│   │   ├── Risk-Weighted Asset Calculation Methodology.docx.pdf
-│   │   └── Task 2-Template email.docx
-│   └── outputs/
-│       └── Task2_Email_to_Manager_RWA_Verification.docx  ← Manager escalation email
-│
-├── Task3_Omicron_Impact/
-│   ├── inputs/
-│   │   ├── Task 3-Data.xlsx                   ← Spending and COVID case data
-│   │   └── Task 3 - Draft Slide Pack Resource.pptx
-│   ├── graphs/                                ← Charts embedded in output deck
-│   │   ├── graph1_total_vs_cases.png
-│   │   ├── graph2_categories.png
-│   │   └── graph3_omicron_cases.png
-│   └── outputs/
-│       └── Task3_Omicron_Impact_Using_Draft_Template_with_Graphs.pptx
-│
-└── Task4_EWT_MAT_Report/
-    ├── inputs/
-    │   ├── Task 4-Data.xlsx                   ← Daily deposit and loan positions
-    │   └── Task 4 - Draft Slide Pack - Resource.pptx
-    ├── task4_graphs/                          ← Charts embedded in output deck
-    │   ├── entity_surplus.png
-    │   ├── surplus_charts.png
-    │   └── surplus_plot.png
-    └── outputs/
-        └── Task4_EWT_MAT_Report.pptx          ← Final breach report for CFO/Treasurer
-```
-
-## Conclusion
-
-This simulation covers four connected areas of a bank's finance work.
-
-Task 1 gave a clear picture of Citi's 2022 financial health. Revenue growth was broad-based, driven by rising interest rates and institutional client activity. Building the credit card portfolio in PBWM carried a short-term cost, though: the ACL reserve build cut group Net Income by more than a fifth. The 2023 planning challenge is to show that this cost was a deliberate investment, by showing credit performance stabilizing within forecast parameters.
-
-Task 2 found a control weakness: all reporting units misapplied Basel III risk weights. The biggest problem was Unit D, whose reported RWA could not be reconciled with any valid methodology. That points to a data integrity or process failure in the unit's capital reporting, not just an arithmetic error. Units C and D are non-compliant with the 10.5% CAR minimum and need immediate remediation.
-
-Task 3 answered a live business question when Omicron emerged. By late 2021 consumers had adapted to pandemic conditions, there were no new lockdowns and spending was rising, so a repeat of the 2020 collapse looked unlikely. That supports keeping the volume growth assumptions in the 2022 AOP.
-
-Task 4 turned daily liquidity data into an escalation. Entity 2's MAT breach is a real liquidity stress event: a negative surplus means the entity cannot cover its loan book from deposits alone. The problem is specific to Entity 2 (Entities 1 and 3 look manageable), it has built up over time (cumulative loan growth of about 60% since January) and it needs action now rather than at the next scheduled review.
-
-Across the four tasks the work is the same: turn complex data into clear insight for leadership, whether the question is strategic, regulatory, commercial or operational.
-
-Program: Citi Finance Virtual Experience Program. Each task's output files hold the full methodology, source data and supporting calculations.
+<a href="../jpmorgan-quantitative-research"><img src="../images/button_prev_jpm_qr.svg" height="42" alt="Previous: J.P. Morgan, quant"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../citi-services"><img src="../images/button_next_citi_tts.svg" height="42" alt="Next: Citi, cards"></a>

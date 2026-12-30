@@ -1,181 +1,69 @@
-# BofA Investment Banking Virtual Experience: Webflix M&A Strategic Advisory
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_bofa_mobile.svg"><img src="../images/banner_bofa.svg" width="100%" alt="Bank of America Investment Banking: Acquisition target for a streaming company Nintendo, with a business value of $68.9bn. What Nintendo is worth, $bn: Business 68.9, With net cash 78.1. From my DCF model, base case."></picture></h1>
 
-An M&A analysis for Webflix, Inc., completed as part of the Bank of America Investment Banking Virtual Experience Program (VEP) on The Forage.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F04_DCF_Valuation%2Foutput%2FNintendo_DCF_Valuation_FINAL.xlsx"><img src="../images/button_excel_nintendo_valuation.svg" height="42" alt="Nintendo valuation (Excel)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F05_Two_Pager_Presentation%2Foutput%2FNintendo_Two_Pager_FINAL.pptx"><img src="../images/button_powerpoint_two_page_pitch.svg" height="42" alt="Two-page pitch (PowerPoint)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F02_Financial_Summary%2Foutput%2FWebflix%2520Financial%2520Summary%2520Completed.xlsx"><img src="../images/button_excel_webflix_numbers.svg" height="42" alt="Webflix numbers (Excel)"></a>
+<a href="06_Voicemail_Script/Voicemail_Script_Susan.txt"><img src="../images/button_notes_voicemail.svg" height="42" alt="Voicemail (Notes)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-## Table of contents
+Webflix is a made-up streaming company that wants to grow outside films and series. I act as the analyst in the bank's deal team: I look at four possible targets, choose one, put a price on it and prepare the first contact.
 
-- [Project overview](#project-overview)
-- [About BofA IB VEP (The Forage)](#about-bofa-ib-vep-the-forage)
-- [Tasks completed: Summary table](#tasks-completed-summary-table)
-- [Detailed task breakdown](#detailed-task-breakdown)
-  - [Task 1: SWOT analysis, threats section](#task-1-swot-analysis-threats-section)
-  - [Task 2: Financial summary Excel](#task-2-financial-summary-excel)
-  - [Task 3: M&A target screening & recommendation](#task-3-ma-target-screening--recommendation)
-  - [Task 4: Nintendo DCF valuation](#task-4-nintendo-dcf-valuation)
-  - [Task 5: Two-pager presentation (pitch material)](#task-5-two-pager-presentation-pitch-material)
-  - [Task 6: Voicemail script for Nintendo CDO outreach](#task-6-voicemail-script-for-nintendo-cdo-outreach)
-- [Key results & valuation summary](#key-results--valuation-summary)
-- [Conclusion & key takeaways](#conclusion--key-takeaways)
-- [Repository structure](#repository-structure)
+I recommend Nintendo. It brings games, a strong position in Japan and characters that everybody knows. My model gives a value of $68.9bn for the business, or $78.1bn with its net cash.
 
-## Project overview
+<picture><source media="(max-width: 640px)" srcset="../images/chart_bofa_mobile.svg"><img src="../images/chart_bofa.svg" width="100%" alt="Value at different exit multiples. Value of the business in $bn, at a discount rate of 8.5%. 11.0x: 64.4; 11.5x: 66.7; 12.0x, base case: 68.9; 12.5x: 71.2; 13.0x: 73.5. About 80% of the value comes from the years after 2026, so the exit multiple matters a lot."></picture>
 
-This project simulates an investment banking M&A engagement at Bank of America. As an analyst on the deal team, I supported Managing Director Susan and Vice President Paula in evaluating strategic M&A opportunities for Webflix, Inc., a streaming and entertainment company.
+## What I did
 
-The engagement focused on identifying, analyzing, and pitching Nintendo Co., Ltd. as an acquisition target that would expand Webflix's total addressable market (TAM) into interactive entertainment and gaming while deepening its presence in the Asia-Pacific region.
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_1_mobile.svg"><img src="../images/task_bofa_1.svg" width="100%" alt="Task 1. Threats for Webflix. Two threats: strong competition with piracy, and stricter rules on big mergers."></picture>
 
-## About BofA IB VEP (The Forage)
+<a href="01_SWOT_Analysis/input/Task%201%20-%20Resource%20-%20SWOT%20Template%20v03.pdf"><img src="../images/button_view_pdf_template.svg" height="37" alt="Template: PDF, open"></a>
 
-The Bank of America Investment Banking Virtual Experience Program is a self-paced program on The Forage platform. It covers the day-to-day work of an investment banking analyst.
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_2_mobile.svg"><img src="../images/task_bofa_2.svg" width="100%" alt="Task 2. Webflix in numbers. Three years of accounts, margins and debt ratios in one sheet."></picture>
 
-### Key learning objectives
-- Conducting financial analysis and building DCF models
-- Preparing client-ready deliverables (one-pagers, pitch materials)
-- Performing SWOT and strategic analysis for M&A
-- Drafting professional communications (emails, voicemail scripts)
-- Understanding deal process, client management, and internal collaboration
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F02_Financial_Summary%2Foutput%2FWebflix%2520Financial%2520Summary%2520Completed.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="02_Financial_Summary/output/Webflix%20Financial%20Summary%20Completed.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-The tasks match what analysts do on live M&A mandates: target screening, valuation and presentation development.
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_3_mobile.svg"><img src="../images/task_bofa_3.svg" width="100%" alt="Task 3. Choose a target. Nintendo, after a look at Spotify, Sony Pictures and Vivendi."></picture>
 
-## Tasks completed: Summary table
+<a href="03_MnA_Target_Evaluation/recommendation.txt"><img src="../images/button_view_notes_note.svg" height="37" alt="Note: open"></a>
 
-| Task # | Task Name | Description | Key Deliverables | Output Files |
-|--------|----------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------|-------------------------------------------|
-| 1 | SWOT Analysis | Identified two key threats Webflix faces using its 10-K filing | SWOT threats section | SWOT Template (completed) |
-| 2 | Financial Summary | Populated 2020A & 2021A financials, derived metrics, and ratios | Completed Excel with 3 years of data | Webflix Financial Summary Completed.xlsx |
-| 3 | M&A Target Evaluation | Evaluated 4 potential targets (Spotify, Sony, Nintendo, Vivendi) | Recommendation: Nintendo as top target | Internal memo / email |
-| 4 | DCF Valuation | Built full 5-year DCF model for Nintendo with sensitivity analysis | DCF one-pager | Nintendo_DCF_Valuation_FINAL.xlsx |
-| 5 | Two-Pager Presentation | Created a 2-slide deck (company profile and DCF analysis) with native charts | Pitch material for the Webflix CEO | Nintendo_Two_Pager_FINAL.pptx |
-| 6 | Voicemail Script | Drafted a voicemail for Susan to Nintendo's CDO (Bob Jones) | Voicemail script | Voicemail_Script_Susan.txt |
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_4_mobile.svg"><img src="../images/task_bofa_4.svg" width="100%" alt="Task 4. Value Nintendo. Five-year DCF with a table for different rates and multiples."></picture>
 
-## Detailed task breakdown
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F04_DCF_Valuation%2Foutput%2FNintendo_DCF_Valuation_FINAL.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="04_DCF_Valuation/output/Nintendo_DCF_Valuation_FINAL.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-### Task 1: SWOT analysis, threats section
-Objective: Identify external threats Webflix faces that could impact a potential M&A strategy.
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_5_mobile.svg"><img src="../images/task_bofa_5.svg" width="100%" alt="Task 5. Pitch. Two slides for the CEO of Webflix, with charts that can be edited."></picture>
 
-Key Threats Identified:
-- Intense Competition & Piracy: The streaming industry remains highly competitive with Netflix, Disney+, Amazon Prime, and emerging platforms. Content piracy continues to erode revenue.
-- Regulatory & Antitrust Risks: Increasing scrutiny on big tech and media consolidation (especially in gaming/streaming) could complicate large acquisitions and content licensing deals.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fbofa-investment-banking%2F05_Two_Pager_Presentation%2Foutput%2FNintendo_Two_Pager_FINAL.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="05_Two_Pager_Presentation/output/Nintendo_Two_Pager_FINAL.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-Deliverable: A threats section written for a banking or consulting reader.
+<picture><source media="(max-width: 640px)" srcset="../images/task_bofa_6_mobile.svg"><img src="../images/task_bofa_6.svg" width="100%" alt="Task 6. First contact. A voicemail that invites Nintendo to dinner during CES in Las Vegas."></picture>
 
-### Task 2: Financial summary Excel
-Objective: Build a clean, banker-style financial summary using Webflix's 10-K.
+<a href="06_Voicemail_Script/Voicemail_Script_Susan.txt"><img src="../images/button_view_notes_text.svg" height="37" alt="Text: open"></a>
 
-Completed Sections:
-- Income Statement (Revenue, Cost of Revenues, Gross Profit, Operating Income)
-- Balance Sheet (Cash, Debt, Equity)
-- Cash Flow Statement (CFO, CFI, FCF)
-- Derived Metrics: Gross Margin, EBITDA, EBITDA Margin, Leverage Ratios (Debt/EBITDA, Debt/Assets, Debt/Book Cap)
+## Webflix before the deal
 
-Takeaway: Webflix grew revenue strongly but faced margin pressure and negative free cash flow in recent years, which makes diversification into higher-margin gaming content attractive.
+<picture><source media="(max-width: 640px)" srcset="../images/table_bofa_1_mobile.svg"><img src="../images/table_bofa_1.svg" width="100%" alt=", 2019, 2020, 2021; Revenue, $20.2bn, $25.0bn, $29.7bn; EBITDA margin, 13.4%, 18.8%, 21.6%; Debt / EBITDA, 5.5x, 3.5x, 2.4x; Free cash flow, -$3.3bn, $1.9bn, -$0.9bn"></picture>
 
-### Task 3: M&A target screening & recommendation
-Objective: Evaluate four potential acquisition targets against Webflix's stated goals:
-- Expand TAM beyond linear/streaming content
-- Increase geographic and product diversity
-- Avoid music business exposure
+The company is growing and its debt is easier to carry each year, but the cash flow is still not stable.
 
-Final Recommendation: Nintendo Co., Ltd.
+<details>
+<summary><b>The assumptions in the valuation</b></summary>
+<br>
 
-Rationale:
-- Strong IP portfolio (Mario, Pokémon, Zelda)
-- Hardware + software ecosystem with high switching costs
-- Significant APAC exposure (Japan + Asia growth)
-- Highly accretive to Webflix's valuation and strategic positioning
+<picture><source media="(max-width: 640px)" srcset="../images/table_bofa_2_mobile.svg"><img src="../images/table_bofa_2.svg" width="100%" alt="Assumption, Value; Revenue growth, 5% a year, 2022 to 2026; EBITDA margin, from 39.7% to 42.0%; Discount rate, 8.5%; Exit multiple, 12.0x EBITDA; Tax rate, 40%; Cash and debt, $9.2bn and $50m; Full range in the table, $62bn to $76bn"></picture>
 
-### Task 4: Nintendo DCF valuation
-Objective: Build a DCF model to determine Nintendo's implied enterprise and equity value.
+</details>
 
-Model Highlights:
-- 5-year explicit forecast (2022E to 2026E)
-- Revenue CAGR: 5%
-- EBITDA margin expansion: 39.7% → 42.0%
-- WACC: 8.5%
-- Terminal Multiple: 12.0x
-- Implied Share Price: $78.71
-- Implied TEV: $69.56B
+## Notes
 
-Sensitivity Analysis: Full two-way table showing valuation range of $62B to $82B depending on WACC and exit multiple.
+- The slides show $69.6bn and $78.7bn. The workbook gives $68.9bn and $78.1bn, and this page follows the workbook.
+- The assumptions come from the exercise. I did not choose them.
 
-Deliverable: Excel file with assumptions, projections, valuation bridge, and sensitivity tables.
+**Skills:** DCF valuation, financial summary, target screening, pitch slides, client communication<br>
+**Done:** May 2026, on [The Forage](https://www.theforage.com/)
 
-### Task 5: Two-pager presentation (pitch material)
-Objective: Create a 2-slide deck for Susan to present to Webflix's CEO.
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Bank of America.
 
-Slide 1: Company Profile:
-- Overview, Strategic Rationale, Company Description
-- Historical Financials table (2017 to 2021)
-- Native PowerPoint clustered bar chart (Revenue & Op. Profit)
-- Native pie chart (Revenue by Geography)
-- Key Franchise Assets
+---
 
-Slide 2: DCF Analysis:
-- Valuation Summary box (highlighted)
-- Key DCF outputs
-- Two formatted sensitivity tables
-- Clear investment thesis and conclusion
-
-Design: Bank of America color scheme and native, editable charts.
-
-### Task 6: Voicemail script for Nintendo CDO outreach
-Objective: Draft a voicemail for Susan to leave for Bob Jones (Corporate Development Officer at Nintendo) ahead of the CES Conference.
-
-Key Elements Included:
-- Personal introduction and context (CES speaking engagement)
-- Value proposition (Webflix's interest in strategic alternatives)
-- Specific call-to-action (dinner at Bottoms Up Cafe)
-- Clear next steps (assistant follow-up)
-
-## Key results & valuation summary
-
-### Nintendo DCF: Implied valuation
-
-| Metric | Value |
-|---------------------------|----------------|
-| Implied Enterprise Value | $69.56 billion |
-| Implied Equity Value | $78.71 billion |
-| Implied Share Price | $78.71 |
-| Valuation Range (Sensitivity) | $62B to $82B |
-
-### Webflix strategic fit: Nintendo acquisition thesis
-
-| Strategic Dimension | Nintendo Contribution | Benefit to Webflix |
-|---------------------------|------------------------------------------------|----------------------------------------|
-| TAM Expansion | Interactive entertainment & gaming | Moves beyond passive streaming |
-| Geographic Diversity | Strong APAC / Japan presence | Reduces North America/Europe concentration |
-| Product Diversification | Hardware + Software + IP ecosystem | Higher margin, recurring revenue |
-| IP Strength | Mario, Pokémon, Zelda | Content moat & cross-promotion |
-
-## Conclusion & key takeaways
-
-The project covered a full M&A mandate. I built a DCF with a sensitivity table, screened four targets against Webflix's goals, produced pitch slides for the CEO and drafted the voicemail that opens the relationship with Nintendo.
-
-Final recommendation: Nintendo is a strong acquisition candidate for Webflix. At an implied share price of $78.71, the deal adds gaming, intellectual property and geographic diversification.
-
-## Repository structure
-
-```
-BofA-IB-VEP-Webflix-MnA-Project/
-├── README.md                          ← This file
-├── tasks/
-│   ├── input/
-│   │   ├── Webflix Financial Summary Template.xlsx
-│   │   ├── DCF Template BofA_vf.xlsx
-│   │   ├── DCF Assumptions.pdf
-│   │   ├── Annual Report WFLX FYE 2021.pdf
-│   │   └── 2021 Nintendo Annual Report.pdf
-│   └── output/
-│       ├── Webflix Financial Summary Completed.xlsx
-│       ├── Nintendo_DCF_Valuation_FINAL.xlsx
-│       ├── Nintendo_Two_Pager_FINAL.pptx
-│       └── Voicemail_Script_Susan.txt
-└── assets/
-    └── (supporting images & charts)
-```
-
-Prepared by: Analyst, M&A / Strategic Finance
-Program: Bank of America Investment Banking Virtual Experience Program (The Forage)
-Date: May 2026
-
-This project is for educational and portfolio purposes only.
+<a href="../ey-forensic-and-integrity-services"><img src="../images/button_prev_ey.svg" height="42" alt="Previous: EY"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../citi-investment-banking"><img src="../images/button_next_citi_ib.svg" height="42" alt="Next: Citi, banking"></a>

@@ -1,112 +1,61 @@
-# Citi Investment Banking Job Simulation: Best Buy M&A Case
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_citi_ib_mobile.svg"><img src="../images/banner_citi_ib.svg" width="100%" alt="Citi Investment Banking: Best Buy: profile and valuation It trades at half the median multiple of its group. Company value / EBITDA: Best Buy 5.8x, Group median 11.5x. Market data of 1 May 2026."></picture></h1>
 
-Best Buy is a strong M&A target: a consumer technology retailer that has gone digital, trades at a large discount to its peers and has a path to re-rating through membership economics and operating leverage.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F01_Target_Profile%2Foutput%2FBest_Buy_Company_Profile.pptx"><img src="../images/button_powerpoint_company_profile.svg" height="42" alt="Company profile (PowerPoint)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F02_IS_Model%2Foutput%2FBest_Buy_IS_Projection_Model.xlsx"><img src="../images/button_excel_five_year_model.svg" height="42" alt="Five-year model (Excel)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F03_Trading_Comps%2Foutput%2FBest_Buy_Trading_Comps_Analysis.xlsx"><img src="../images/button_excel_trading_comps.svg" height="42" alt="Trading comps (Excel)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-Target Company: Best Buy Co., Inc. (NYSE: BBY)
+Best Buy sells electronics in more than a thousand shops in the US and Canada. The case asks if it could be a good company to acquire. I prepare what an analyst prepares: a one-page profile, a forecast, a comparison with similar shops and a short opinion.
 
-## Table of contents
+Best Buy looks cheap, and I would study it further. It trades at 5.8 times its EBITDA, and the median of the group is 11.5.
 
-- [Repository purpose](#repository-purpose)
-- [Task-by-task breakdown](#task-by-task-breakdown)
-  - [01_Target_Profile/: M&A target company profile](#01_target_profile-ma-target-company-profile)
-  - [02_IS_Model/: Financial modeling basics](#02_is_model-financial-modeling-basics)
-  - [03_Trading_Comps/: Spreading comps](#03_trading_comps-spreading-comps)
-  - [04_Key_Findings/: Synthesize key findings](#04_key_findings-synthesize-key-findings)
-  - [executive_summary/](#executive_summary)
-- [What the submission covers](#what-the-submission-covers)
+<picture><source media="(max-width: 640px)" srcset="../images/chart_citi_ib_mobile.svg"><img src="../images/chart_citi_ib.svg" width="100%" alt="Valuation multiples of the group. Company value divided by EBITDA. Costco: 31.2x; Walmart: 23.8x; Home Depot: 15.5x; Lowe's: 14.0x; Target: 9.1x; Macy's: 6.4x; Best Buy: 5.8x; Kohl's: 5.7x. Macy's and Kohl's are just as cheap. So the discount is real, but it needs an explanation."></picture>
 
-## Repository purpose
+## What I did
 
-This folder holds my submission for a Citi-style investment banking M&A simulation. It follows the workflow an analyst uses to evaluate an acquisition target: company profile, financial model, comparable company analysis and a written synthesis. All source materials and final deliverables are included.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_ib_1_mobile.svg"><img src="../images/task_citi_ib_1.svg" width="100%" alt="Task 1. Company profile. One slide: 1,144 shops, revenue of $51.3bn, company value of $18.5bn."></picture>
 
-## Task-by-task breakdown
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F01_Target_Profile%2Foutput%2FBest_Buy_Company_Profile.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="01_Target_Profile/output/Best_Buy_Company_Profile.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-### 01_Target_Profile/: M&A target company profile
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_ib_2_mobile.svg"><img src="../images/task_citi_ib_2.svg" width="100%" alt="Task 2. Five-year model. Revenue from $51.8bn to $83.4bn, and EBITDA from $3.9bn to $6.7bn."></picture>
 
-Context: On live deals the first deliverable is usually a one-page company profile that the deal team and clients can scan quickly. It has to be accurate and show the main investment highlights and risks.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F02_IS_Model%2Foutput%2FBest_Buy_IS_Projection_Model.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="02_IS_Model/output/Best_Buy_IS_Projection_Model.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-Objective: Populate the provided skeleton template with accurate financial data, enterprise value build-up, leadership information, and recent strategic developments.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_ib_3_mobile.svg"><img src="../images/task_citi_ib_3.svg" width="100%" alt="Task 3. Compare with other shops. Best Buy and seven peers, with every multiple as a formula."></picture>
 
-Input Files:
-- `Target Profile Skeleton.pptx`: Pre-formatted template with placeholders for founded year, store count, revenue, EBITDA, EV bridge, leadership, and recent news.
-- `Best Buy Q3FY23 Results.pdf`: Primary source document containing Q3 financials, balance sheet (for debt and cash figures), leadership mentions, and discussion of the Totaltech membership launch.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-investment-banking%2F03_Trading_Comps%2Foutput%2FBest_Buy_Trading_Comps_Analysis.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="03_Trading_Comps/output/Best_Buy_Trading_Comps_Analysis.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-Output:
-- `Best_Buy_Company_Profile.pptx`: One-slide profile with:
-  - Company snapshot (founded 1966, 1,144 stores, ~$51.3B revenue, ~$3.3B EBITDA)
-  - Enterprise Value build-up (~$18.47B) using the standard formula (Market Cap + Short-term Debt + Long-term Debt minus Cash)
-  - Full leadership team (Corie Barry, CEO, Matt Bilunas, CFO, Jason Bonfig, Chief Customer Officer, etc.)
-  - Strategic news summary on the launch of Totaltech, its margin implications, and long-term value creation potential
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_ib_4_mobile.svg"><img src="../images/task_citi_ib_4.svg" width="100%" alt="Task 4. Read the investor update. The strategy in short, from a presentation of 92 pages."></picture>
 
-### 02_IS_Model/: Financial modeling basics
+<a href="04_Key_Findings/input/2022%20Investor%20Update.pdf"><img src="../images/button_view_pdf_source_pdf.svg" height="37" alt="Source, PDF: PDF, open"></a>
 
-Context: Every M&A process requires a defensible financial model. Analysts build driver-based projections that the deal team can sensitize for different scenarios (base, upside, downside) and use as the foundation for valuation work (DCF, LBO, accretion/dilution).
+## What I take from it
 
-Objective: Construct a clean, formula-driven 5-year income statement projection model using 2022 actuals and the prescribed operating assumptions.
+- **What could raise the price:** the paid membership Totaltech, sales that combine shops and web, and lower costs.
+- **What the company promises for FY25:** revenue of $53.5bn to $56.5bn, with an operating margin of 6.3% to 6.8%.
+- **Main risk:** Kohl's and Macy's have almost the same low multiple. Maybe the market does not trust this type of shop in general.
 
-Input Files:
-- `IS Template.xlsx`: Blank income statement template with proper line-item structure and formatting conventions.
-- `FY22 Annual Report.pdf`: 10-K filing providing the actual 2022 figures for Revenue ($51.8B), COGS, SG&A, and other line items.
+<details>
+<summary><b>The assumptions in the model</b></summary>
+<br>
 
-Output:
-- `Best_Buy_IS_Projection_Model.xlsx`: Fully linked 5-year model (2022A to 2027P) with:
-  - 10% YoY revenue growth throughout the projection period
-  - COGS margin declining linearly from 77% to 76%
-  - SG&A margin declining linearly from 16.5% to 16%
-  - Depreciation stepped up to 1.5% of revenue after 2022
-  - Amortization held constant at $100M
-  - Interest expense and tax rate held constant at 20%
-  - All calculations flow left-to-right with proper cell references (no hardcoded values in projected years)
+<picture><source media="(max-width: 640px)" srcset="../images/table_citi_ib_1_mobile.svg"><img src="../images/table_citi_ib_1.svg" width="100%" alt="Line, Assumption; Revenue, +10% a year; Cost of goods, from 77% to 76% of revenue; Selling and general costs, from 16.5% to 16% of revenue; Depreciation, 1.5% of revenue; Amortisation, $100m a year; Tax rate, 20%"></picture>
 
-Key Outputs: Revenue grows to $83.3B by 2027; EBITDA margin expands to 7.0%; Net Income reaches $4.24B.
+</details>
 
-### 03_Trading_Comps/: Spreading comps
+## Notes
 
-Context: Trading comps are the fastest way to benchmark valuation. A well-built comps table with live formulas allows the team to instantly see how the target trades relative to peers and identify re-rating potential or over/undervaluation.
+- The 10% growth is given by the exercise. The targets of the company are much lower, so I read the forecast as practice and not as a prediction.
+- The profile uses the 2022 accounts, and the comparison uses market data of 1 May 2026. This is why the company value is different in the two files.
+- The median of 11.5x includes Best Buy.
 
-Objective: Populate the trading comps template for Best Buy plus seven peer big-box retailers, apply consistent formatting and sign conventions, and calculate mean/median multiples.
+**Skills:** company profile, income statement model, trading comparables, reading long reports<br>
+**Done:** May 2026, on [The Forage](https://www.theforage.com/)
 
-Input Files:
-- `Trading Comps Template (1).xlsx`: Pre-formatted blank comps sheet with columns for Price, Market Cap, Enterprise Value, Revenue, EBITDA, margins, and multiples.
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Citi.
 
-Output:
-- `Best_Buy_Trading_Comps_Analysis.xlsx`: Comps table with:
-  - All multiples calculated with live Excel formulas (EV/Revenue = EV ÷ Revenue, EV/EBITDA = EV ÷ EBITDA, etc.)
-  - Mean EV/Revenue: 1.18x | Median: 1.12x
-  - Mean EV/EBITDA: 13.9x | Median: 11.5x
-  - Best Buy trading at only 5.75x EV/EBITDA, a discount of about 50% to the peer median, which points to re-rating upside as Totaltech scales and margins expand
+---
 
-### 04_Key_Findings/: Synthesize key findings
-
-Context: After completing the quantitative work, the analyst must synthesize the qualitative story, what is the company's strategy, where is it going, and what are the key value drivers and risks? This becomes the foundation of the investment memo and client discussions.
-
-Objective: Read the full 2022 Investor Update and distill the company's strategic path forward into a concise, stakeholder-focused summary.
-
-Input Files:
-- `2022 Investor Update.pdf`: 92-page investor presentation (March 2022) covering FY22 results, FY23 outlook, Totaltech strategy, omnichannel evolution, and long-term financial targets.
-
-Output:
-- `Key_Findings_Summary.md`: Summary covering:
-  - Record FY22 performance that already exceeded the original FY25 targets set in 2019
-  - Raised FY25 goals ($53.5 to 56.5B revenue, 6.3 to 6.8% non-GAAP operating margin)
-  - Three strategic pillars: (1) unique tech solutions provider for the connected home, (2) customer-centric ecosystem via Totaltech + omnichannel, (3) operational excellence and efficiency investments
-  - Totaltech as the central growth driver (recurring revenue + higher lifetime value) despite near-term margin pressure
-
-### executive_summary/
-
-Contains the M&A investment thesis, including:
-- Valuation context (Best Buy at ~5.8x EV/EBITDA vs. peers at 11.5x median)
-- Value drivers table (Totaltech, omnichannel, Best Buy Ads, store optimization, category expansion)
-- Key risks and mitigants
-- Recommended next steps for the deal team (LBO modeling, synergy identification, Totaltech unit economics deep-dive)
-
-## What the submission covers
-
-- Workflow: profile, model, comps and a written synthesis, the same sequence a junior banker follows on a live deal
-- Models: formula-driven, with no hardcoded values in projected periods
-- Formatting: consistent, with standard sign conventions and a traceable path from input to output
-- Thesis: why Best Buy looks undervalued and what could close the gap
-- Sources: every source document and deliverable is included
-
-Total size: about 23 MB, mostly the source PDFs.
-
+<a href="../bofa-investment-banking"><img src="../images/button_prev_bofa.svg" height="42" alt="Previous: Bank of America"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../jpmorgan-investment-banking"><img src="../images/button_next_jpm_ib.svg" height="42" alt="Next: J.P. Morgan, banking"></a>
