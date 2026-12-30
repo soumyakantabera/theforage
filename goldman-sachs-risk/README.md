@@ -1,99 +1,61 @@
-# Goldman Sachs Risk Virtual Experience
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_gs_risk_mobile.svg"><img src="../images/banner_gs_risk.svg" width="100%" alt="Goldman Sachs Risk: Risk identification and credit assessment One of the four borrowers is high risk. Savings for each $1 of debt: Person 1 $3.00, Person 2 $1.20, Person 3 $0.22, Person 4 $0.40. Person 3 is the high risk one."></picture></h1>
 
-Program: Risk Management Simulation for Operations & Credit Analyst Roles
-Focus: Identifying, categorizing, and mitigating risks in daily life and financial contexts.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-risk%2FTask2_Credit_Risk_Assessment%2FOutput%2FCredit_Risk_Analysis_Report.docx"><img src="../images/button_word_credit_report.svg" height="42" alt="Credit report (Word)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-risk%2FTask1_Daily_Risk_Management%2FOutput%2FDaily_Life_Risk_Analysis.docx"><img src="../images/button_word_daily_life_risks.svg" height="42" alt="Daily life risks (Word)"></a>
+<a href="Task1_Daily_Risk_Management/Output/Daily_Life_Risk_Analysis.md"><img src="../images/button_notes_read_it_here.svg" height="42" alt="Read it here (Notes)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-## Table of contents
+The program starts with risk types in everyday situations, and then applies them to lending.
 
-- [Task 1: Managing risk in your daily life](#task-1-managing-risk-in-your-daily-life)
-- [Task 2: Individual credit risk assessment](#task-2-individual-credit-risk-assessment)
-- [Work results summary](#work-results-summary)
-  - [Task 1: Daily life risks identified & categorized](#task-1-daily-life-risks-identified--categorized)
-  - [Task 2: Credit risk assessment results](#task-2-credit-risk-assessment-results)
-- [Repository structure](#repository-structure)
+First I list the risks in three normal situations, then I use the same way of thinking for four people who ask for credit. One of them is high risk.
 
-## Task 1: Managing risk in your daily life
+<picture><source media="(max-width: 640px)" srcset="../images/chart_gs_risk_mobile.svg"><img src="../images/chart_gs_risk.svg" width="100%" alt="Risk level of the four borrowers. My answer for each of them. Low to moderate, Entrepreneur, 760 score, no late payments; Moderate, Professional, 700 score, 1 late payment; High, IT consultant, 660 score, 2 late payments; Moderate to high, Business owner, 720 score, 1 late payment. Made-up people. The score and the savings count for 25% each."></picture>
 
-### What you'll learn
-- How to systematically identify, categorize (Market, Credit, Operational, Liquidity, Model, Enterprise Risk), and prioritize risks in everyday scenarios.
-- Practical application of risk management frameworks used at Goldman Sachs to personal and professional situations.
-- Critical thinking for mitigation strategies that reduce impact and likelihood.
+## What I did
 
-### What you'll do
-- Review three relatable scenarios: getting to a 9:00 a.m. Monday exam, organizing a weekend road trip with friends, and planning an on-campus event.
-- List and categorize all potential risks for each scenario.
-- Compare them with the financial and operational risks a global institution like Goldman Sachs faces.
+<picture><source media="(max-width: 640px)" srcset="../images/task_gs_risk_1_mobile.svg"><img src="../images/task_gs_risk_1.svg" width="100%" alt="Task 1. Risks in daily life. A Monday exam, a weekend by car and an event on campus, with a plan for each risk."></picture>
 
-### Input
-- `Task1_Daily_Risk_Management/Input/image.png`: Detailed risk table with 5 categorized risks per scenario (Market Risk, Credit Risk, Operational Risk, Liquidity Risk, Model Risk, Enterprise Risk).
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-risk%2FTask1_Daily_Risk_Management%2FOutput%2FDaily_Life_Risk_Analysis.docx"><img src="../images/button_view_word_word.svg" height="37" alt="Word: view online"></a> <a href="Task1_Daily_Risk_Management/Output/Daily_Life_Risk_Analysis.docx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Word"></a>
+<a href="Task1_Daily_Risk_Management/Output/Daily_Life_Risk_Analysis.md"><img src="../images/button_view_notes_online.svg" height="37" alt="Online: open"></a>
 
-### Output
-- `Task1_Daily_Risk_Management/Output/Daily_Life_Risk_Analysis.docx`: Risk register that expands on the table with more risks, impact assessments and mitigation recommendations for each scenario.
+<picture><source media="(max-width: 640px)" srcset="../images/task_gs_risk_2_mobile.svg"><img src="../images/task_gs_risk_2.svg" width="100%" alt="Task 2. Four borrowers. A risk level for each person, and what the bank could offer."></picture>
 
-Takeaway: Identifying risks is the first step toward operational resilience, whether the case is a student exam or a multi-billion-dollar trade settlement at Goldman Sachs.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-risk%2FTask2_Credit_Risk_Assessment%2FOutput%2FCredit_Risk_Analysis_Report.docx"><img src="../images/button_view_word_word.svg" height="37" alt="Word: view online"></a> <a href="Task2_Credit_Risk_Assessment/Output/Credit_Risk_Analysis_Report.docx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Word"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-risk%2FTask2_Credit_Risk_Assessment%2FInput%2FRisk%2520Calculator.xlsx"><img src="../images/button_view_excel_calculator.svg" height="37" alt="Calculator: Excel, view online"></a> <a href="Task2_Credit_Risk_Assessment/Input/Risk%20Calculator.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Calculator"></a>
 
-## Task 2: Individual credit risk assessment
+## The four borrowers
 
-### What you'll learn
-- Credit risk assessment fundamentals: evaluating default likelihood using credit history, repayment capacity, income stability, and financial buffers.
-- How Goldman Sachs analysts use weighted models (Credit Score 25%, Savings 25%, Income/Debt 20% each, Late Payments 10%) to quantify risk.
-- The impact of small changes in variables on overall risk category and decision-making.
+<picture><source media="(max-width: 640px)" srcset="../images/table_gs_risk_1_mobile.svg"><img src="../images/table_gs_risk_1.svg" width="100%" alt="Person, Income, Savings, Debt, What I suggest; 1. Entrepreneur, $280k, $450k, $150k, Good client, talk about investments; 2. Professional, $180k, $120k, $100k, A mortgage is possible, with automatic payments; 3. IT consultant, $100k, $20k, $90k, First reduce the debt, then ask again; 4. Business owner, $150k, $80k, $200k, Help with cash flow, strict conditions"></picture>
 
-### What you'll do
-- Input persona financial profiles into the simplified Risk Calculator.
-- Analyze how different attributes drive High/Moderate/Low risk classifications.
-- Consider what the results mean for lending, portfolio management and client advisory at Goldman Sachs.
+Person 4 has a better score than person 2, but also more debt than savings. A good score alone is not enough.
 
-### Inputs
-- `Task2_Credit_Risk_Assessment/Input/Risk Calculator.xlsx`: Weighted scoring template (defaults show High Risk; adjust with persona data).
-- `Task2_Credit_Risk_Assessment/Input/Task 2 Individual credit risk.docx`: Four fictional personas with detailed financial profiles and notes.
+<details>
+<summary><b>Risk types: everyday examples and banking</b></summary>
+<br>
 
-### Output
-- `Task2_Credit_Risk_Assessment/Output/Credit_Risk_Analysis_Report.docx`: Analysis of all four personas covering risk category, main drivers, sensitivity and Goldman Sachs context.
+<picture><source media="(max-width: 640px)" srcset="../images/table_gs_risk_2_mobile.svg"><img src="../images/table_gs_risk_2.svg" width="100%" alt="Risk type, For a student, For a bank; Market, A bus strike on the exam day, Prices move against you; Credit, The friend forgets the calculator, The other side does not pay; Liquidity, No money on the travel card, No cash when you need it; Operational, The exam ticket is lost, A process or a document fails; Model, You read the timetable wrong, The model is wrong"></picture>
 
-Takeaway: Credit risk changes over time. Monitoring savings-to-debt ratios, late payment history and income stability helps the firm make sound decisions that protect both itself and its clients.
+</details>
 
-## Work results summary
+<details>
+<summary><b>Weights in the calculator</b></summary>
+<br>
 
-### Task 1: Daily life risks identified & categorized
+<picture><source media="(max-width: 640px)" srcset="../images/table_gs_risk_3_mobile.svg"><img src="../images/table_gs_risk_3.svg" width="100%" alt="Credit score, Savings, Income, Debt, Late payments; 25%, 25%, 20%, 20%, 10%"></picture>
 
-| Scenario | # Risks Listed | Dominant Risk Types | Top Mitigation Themes | GS Parallel |
-|---------------------------------|----------------|--------------------------------------|-------------------------------------------|--------------------------------------|
-| 9:00 a.m. Monday Exam | 5+ | Operational, Market, Liquidity, Model | Backup plans, time buffers, digital tools | Trade settlement timing & contingency |
-| Weekend Road Trip | 5+ | Credit, Operational, Market, Liquidity| Shared costs agreements, insurance, route planning | Counterparty risk & liquidity events |
-| On-Campus Event | 5+ | Operational, Market, Credit, Enterprise | Vendor contracts, attendance forecasting, budget reserves | Event-driven market/operational risk |
+</details>
 
-### Task 2: Credit risk assessment results
+## Notes
 
-| Persona | Profile Summary | Calculated Risk Level | Primary Risk Drivers | Key Recommendation for GS Analyst |
-|---------|------------------------------------------|-----------------------|------------------------------------------|---------------------------------------|
-| 1 | Entrepreneur: $280k income, 760 score, $450k savings, $150k debt, 0 late payments | Low-Moderate | Strong savings buffer & credit history | Portfolio diversification advisory |
-| 2 | Professional: $180k income, 700 score, $120k savings, $100k debt, 1 late payment | Moderate | Single late payment + moderate debt | Mortgage + debt consolidation review |
-| 3 | IT Consultant: $100k income, 660 score, $20k savings, $90k debt, 2 late payments | High | Low savings, multiple late payments | Debt restructuring + credit repair plan |
-| 4 | Business Owner: $150k income, 720 score, $80k savings, $200k debt, 1 late payment | Moderate-High | High debt-to-savings ratio | Cash flow management & seasonal buffer |
+- The four people do not exist.
 
-Overall Finding: Savings and credit score carry the highest weights (0.25 each). Small improvements in late payments or savings can shift a profile from High to Moderate risk, which matters for client counseling at Goldman Sachs.
+**Skills:** risk types, credit scoring, clear explanations<br>
+**Done:** April 2026, on [The Forage](https://www.theforage.com/)
 
-## Repository structure
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Goldman Sachs.
 
-```
-gs-risk-virtual-experience/
-├── README.md
-├── Task1_Daily_Risk_Management/
-│   ├── Input/image.png
-│   └── Output/Daily_Life_Risk_Analysis.docx
-├── Task2_Credit_Risk_Assessment/
-│   ├── Input/Risk Calculator.xlsx
-│   ├── Input/Task 2 Individual credit risk.docx
-│   └── Output/Credit_Risk_Analysis_Report.docx
-└── docs/
-    └── Goldman_Sachs_Risk_Experience_Overview.pdf (optional consolidated view)
-```
+---
 
-How to Use:
-1. Start with README for context and results tables.
-2. Review Task 1 image → then read the expanded analysis doc.
-3. Open Risk Calculator, input persona values from the docx, then read the Credit Risk Report.
-4. Use findings for interview prep: "I identified X risks in daily scenarios and saw how a 1-point late payment increase raised risk category by Y%..."
-
-Educational simulation only. All personas and scenarios are fictional.
+<a href="../goldman-sachs-operations"><img src="../images/button_prev_gs_ops.svg" height="42" alt="Previous: Goldman Sachs, operations"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../standard-chartered-credit-analyst"><img src="../images/button_next_sc.svg" height="42" alt="Next: Standard Chartered"></a>

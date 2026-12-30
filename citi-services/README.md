@@ -1,203 +1,61 @@
-# Commercial Card Analytics Case Study: Client Needs Assessment to Executive Reporting
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_citi_tts_mobile.svg"><img src="../images/banner_citi_tts.svg" width="100%" alt="Citi Treasury and Trade Solutions: Commercial card for a restaurant chain Three of ten clients make half of the card spending. Share of card spending, %: Top 3 clients 50.5, Other 7 clients 49.5. 5,000 transactions, $124.2m."></picture></h1>
 
-Citi Treasury and Trade Solutions (TTS), Forage Virtual Experience Program
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_3_Fee_Analysis%2Foutput%2FCiti_Commercial_Card_Fee_Analysis.xlsx"><img src="../images/button_excel_fee_model.svg" height="42" alt="Fee model (Excel)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_2_Card_Pitch%2Foutput%2FCiti_FranchiseFlex_Commercial_Card_Pitch.pptx"><img src="../images/button_powerpoint_card_pitch.svg" height="42" alt="Card pitch (PowerPoint)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_4_Leadership_Insights%2Foutput%2FYoyo_Card_Leadership_Insights_Final.pptx"><img src="../images/button_powerpoint_leadership_deck.svg" height="42" alt="Leadership deck (PowerPoint)"></a>
+<a href="Task_1_Client_Discovery/output/Questionnaire_Email_to_Joe.pdf"><img src="../images/button_pdf_client_questions.svg" height="42" alt="Client questions (PDF)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-## Table of contents
+The client owns 50 restaurants, plans to reach 100, and needs better control of what his managers spend. I prepare the questions for the first meeting and design a company card. After that I look at 5,000 made-up card transactions to see what Citi could earn.
 
-- [Project overview](#project-overview)
-- [Program context](#program-context)
-- [Tasks, approach, and results](#tasks-approach-and-results)
-  - [Task 1: Client discovery and needs assessment](#task-1-client-discovery-and-needs-assessment)
-  - [Task 2: Commercial card product concept and pitch deck](#task-2-commercial-card-product-concept-and-pitch-deck)
-  - [Task 3: Fee modelling and transaction analysis](#task-3-fee-modelling-and-transaction-analysis)
-  - [Task 4: Leadership insights presentation](#task-4-leadership-insights-presentation)
-- [Skills used](#skills-used)
-- [Limitations and scope](#limitations-and-scope)
-- [Repository structure](#repository-structure)
-- [Conclusion](#conclusion)
+Ten clients spent $124.2m in 2022, and three of them made half of it.
 
-## Project overview
+<picture><source media="(max-width: 640px)" srcset="../images/chart_citi_tts_mobile.svg"><img src="../images/chart_citi_tts.svg" width="100%" alt="Card spending is highest in June. Card spending by month in 2022, $m. Jan: 6.8; Feb: 5.5; Mar: 6.8; Apr: 6.8; May: 6.0; Jun: 31.5; Jul: 18.5; Aug: 6.1; Sep: 6.0; Oct: 6.2; Nov: 5.5; Dec: 18.5. June, July and December make 55% of the year."></picture>
 
-This folder documents the commercial card case study I completed in the Citi Forage Virtual Experience Program (Treasury and Trade Solutions track). The program simulates the day-to-day work of a junior product or business analyst on Citi's commercial card team. It has four exercises that build on one another, from client discovery to an executive presentation.
+## What I did
 
-The scenario centres on a long-standing Citi client named Joe, who owns a growing multi-location food-franchise chain. Joe's business is expanding rapidly, his expense management is becoming unmanageable, and Citi sees an opportunity to deepen the relationship by introducing a tailored commercial card product. The four tasks trace that opportunity from the first client conversation through product design, financial modelling, and leadership sign-off.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_tts_1_mobile.svg"><img src="../images/task_citi_tts_1.svg" width="100%" alt="Task 1. Prepare the client questions. A short email with six questions about the business, its needs and its plans."></picture>
 
-All client details, transaction data, and business figures are synthetic and provided by the Forage program for educational purposes. No real Citi client data or live systems are involved.
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_1_Client_Discovery%2Foutput%2FQuestionnaire_Email_to_Joe.docx"><img src="../images/button_view_word_word.svg" height="37" alt="Word: view online"></a> <a href="Task_1_Client_Discovery/output/Questionnaire_Email_to_Joe.docx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Word"></a>
+<a href="Task_1_Client_Discovery/output/Questionnaire_Email_to_Joe.pdf"><img src="../images/button_view_pdf_pdf.svg" height="37" alt="PDF: open"></a>
 
-## Program context
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_tts_2_mobile.svg"><img src="../images/task_citi_tts_2.svg" width="100%" alt="Task 2. Design the card. FranchiseFlex: spending limits, photos of receipts, one view for the head office."></picture>
 
-| Item | Detail |
-|---|---|
-| Program | Citi Forage Virtual Experience, Treasury and Trade Solutions |
-| Track | Commercial Card Analytics |
-| Completed | May 2026 |
-| Format | Self-paced; four sequential case exercises |
-| Dataset | 5,000-row synthetic corporate card transaction file |
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_2_Card_Pitch%2Foutput%2FCiti_FranchiseFlex_Commercial_Card_Pitch.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="Task_2_Card_Pitch/output/Citi_FranchiseFlex_Commercial_Card_Pitch.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-## Tasks, approach, and results
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_tts_3_mobile.svg"><img src="../images/task_citi_tts_3.svg" width="100%" alt="Task 3. Calculate the fees. 5,000 transactions by client, month, type and region."></picture>
 
-### Task 1: Client discovery and needs assessment
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_3_Fee_Analysis%2Foutput%2FCiti_Commercial_Card_Fee_Analysis.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="Task_3_Fee_Analysis/output/Citi_Commercial_Card_Fee_Analysis.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-#### Background
-Before recommending any product, a good analyst needs to understand the client's world. Joe's franchise chain has grown to multiple locations, each with its own expenses, employees making purchases on various cards, and limited central visibility. Citi needs structured information to design the right solution.
+<picture><source media="(max-width: 640px)" srcset="../images/task_citi_tts_4_mobile.svg"><img src="../images/task_citi_tts_4.svg" width="100%" alt="Task 4. Present to the leaders. Five slides with the numbers and what to change."></picture>
 
-#### Approach
-Using the email template and question-design guidance provided by the program, I drafted a client-discovery questionnaire addressed to Joe, in three sections:
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fciti-services%2FTask_4_Leadership_Insights%2Foutput%2FYoyo_Card_Leadership_Insights_Final.pptx"><img src="../images/button_view_powerpoint_powerpoint.svg" height="37" alt="PowerPoint: view online"></a> <a href="Task_4_Leadership_Insights/output/Yoyo_Card_Leadership_Insights_Final.pptx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download PowerPoint"></a>
 
-1. Current expense management: How does Joe track spending today? What tools, cards, or processes are already in place? How many employees make purchases on behalf of the business?
-2. Pain points and friction: Where does the current process break down? Are there recurring issues with receipts, reconciliation, reimbursements, or spend limits?
-3. Business direction: How many locations does Joe plan to open in the next 12 to 24 months? Does he anticipate international expansion? What does "better expense management" look like to him?
+## What the transactions say
 
-The questions were written to balance open-ended responses (which surface unexpected pain points) with structured options (which make it easy for a busy client to respond quickly). The tone is warm and respects Joe's time.
+<picture><source media="(max-width: 640px)" srcset="../images/table_citi_tts_1_mobile.svg"><img src="../images/table_citi_tts_1.svg" width="100%" alt="Question, Answer; Who spends?, Clients 10, 3 and 2 make 50.5% of the total; How?, Cash 51%, online 33%, bank transfer 16%; Where?, 75% at home, 25% abroad; What does Citi earn?, About $1.4m in fees, 1.1% of the spending"></picture>
 
-#### Result
-A questionnaire email in DOCX and PDF. A Citi relationship manager can send it as is to collect what is needed to move from discovery to recommendation: spend volume, employee headcount, current banking relationships and growth trajectory.
+## Comparison with competitors
 
-Output files: `Task_1_Client_Discovery/output/Questionnaire_Email_to_Joe.docx` · `.pdf`
+<picture><source media="(max-width: 640px)" srcset="../images/table_citi_tts_2_mobile.svg"><img src="../images/table_citi_tts_2.svg" width="100%" alt="Card, Yearly fee, At home, Abroad; Citi, $1,200, 0.5% + $0.10, 3% + $5.00; Competitor A, $1,800, 1% + $0.05, 5% + $2.50; Competitor B, $100, 5% + $0.20, 8% + $10.00"></picture>
 
-### Task 2: Commercial card product concept and pitch deck
+Citi has the lowest percentages. Only the fixed fee abroad is higher than the one of competitor A.
 
-#### Background
-With the client profile from Task 1, the next step is to turn those needs into a product pitch. The aim is a commercial card that solves Joe's problems and shows Citi's advantages.
+**What I would do:** take good care of the three big clients, look for new medium ones, and lower the fixed fee abroad.
 
-#### Approach
-I designed a four-slide pitch deck (built on the programme template) introducing the FranchiseFlex Commercial Card, a product concept tailored specifically to franchise businesses with distributed employee spend. The deck was structured as follows:
+## Notes
 
-1. Slide 1: The Client Challenge: A concise summary of Joe's pain points: fragmented spend across locations, lack of real-time visibility, manual reconciliation burden, and plans to expand internationally.
-2. Slide 2: Product Overview and Key Features: The FranchiseFlex card offers per-location spend controls, a centralised online dashboard with real-time transaction feeds, automated monthly reporting, built-in foreign transaction capability for international growth, and an integration API for popular accounting software.
-3. Slide 3: Pricing and Incentives: A transparent fee structure (annual card fee, foreign transaction rate, and a tiered cashback scheme on high-volume spend categories) plus a limited-time launch offer waiving the first-year fee for clients who onboard within the quarter.
-4. Slide 4: Why Citi: A brief competitive positioning slide highlighting Citi's global network, TTS platform stability, and dedicated relationship-manager support.
+- The fee total in the workbook ($156.5m) is wrong, because one formula reads the $5 fixed fee as a percentage. With the correct rate it is $1.41m, the same as in the slides.
+- The slides say 47% for the top three clients. The transactions give 50.5%.
+- FranchiseFlex is my idea for the exercise, not a real Citi product.
 
-Each slide has little text and one message, so a decision-maker can take in the proposition in under two minutes.
+**Skills:** client questions, product design, Excel modelling, slides for leaders<br>
+**Done:** May 2026, on [The Forage](https://www.theforage.com/)
 
-#### Result
-A four-slide pitch deck that a Citi product or relationship manager could present to a franchise client with few changes. It ties Joe's stated challenges to specific product features in plain language.
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Citi.
 
-Output file: `Task_2_Card_Pitch/output/Citi_FranchiseFlex_Commercial_Card_Pitch.pptx`
+---
 
-### Task 3: Fee modelling and transaction analysis
-
-#### Background
-The most analytically intensive task: the program provided a raw Excel file containing 5,000 synthetic corporate card transactions spanning multiple clients, regions, payment types, and months. The goal was to build a financial model that calculates fee revenue, surfaces patterns and allows scenario testing.
-
-#### Approach
-I constructed the fee analysis workbook from scratch in Excel, organising it into clearly labelled worksheets:
-
-Fee Calculation Engine:
-- Applied dynamic fee formulas referencing a centralised parameter table (interchange rate, foreign transaction surcharge, annual card fee per client tier) so that changing any single rate instantly recalculates revenue across all 5,000 rows.
-- Separated domestic and international transactions to apply the correct surcharge logic.
-
-Summary Tables (Pivot-style):
-- *By Client:* Total spend, total fees generated, average transaction size, and fee yield percentage, immediately showing which clients drive the most fee income.
-- *By Region:* Spend and fee breakdown across geographies, revealing whether certain regions are over- or under-represented.
-- *By Payment Type:* Split between credit, charge, and virtual card transactions, highlighting the mix and its fee implications.
-- *By Month:* A 12-month trend view to identify seasonality or growth patterns in spend and fee income.
-
-Competitive Fee Comparison:
-- Mapped Citi's fee structure against two competitor commercial card products (constructed from publicly available reference data provided in the programme), comparing annual fees, foreign transaction rates, and cashback terms side-by-side.
-
-Charts (three embedded visualisations):
-- *Spend Distribution by Client:* Bar chart showing relative client contribution to total portfolio spend.
-- *Payment Mode Mix:* Pie chart of transaction volume by payment type.
-- *Monthly Fee Revenue Trend:* Line chart showing fee income over the 12-month window.
-
-#### Result
-A formula-driven Excel workbook that works as both a revenue model and an analytical summary. Key findings from the dataset:
-
-- A small number of clients account for a disproportionately large share of total spend, indicating client concentration risk that deserves attention in the leadership presentation.
-- Virtual card transactions, while fewer in number, carry a higher average transaction value and therefore a higher fee yield per transaction.
-- Spend peaks in certain months, suggesting seasonal patterns that could inform targeted promotions or limit adjustments.
-- Citi's fee structure is competitive on annual fees but has room to improve on foreign transaction rates relative to at least one competitor.
-
-The model is designed so a colleague can update the fee parameters and immediately see the impact without needing to understand every formula.
-
-Output file: `Task_3_Fee_Analysis/output/Citi_Commercial_Card_Fee_Analysis.xlsx`
-
-### Task 4: Leadership insights presentation
-
-#### Background
-The final task combines the client insight, product concept and data findings into a five-slide executive presentation that senior leadership can review quickly and act on.
-
-#### Approach
-I built the leadership deck on the programme slide template. Each slide has one central message supported by a chart or table pulled directly from the Task 3 workbook:
-
-1. Portfolio Snapshot: High-level metrics, total spend, total fee income, number of active clients, and portfolio growth rate, giving leadership an immediate sense of scale.
-2. Client Concentration Analysis: A ranked view of spend by client with a visual callout of the top-three clients' combined share. This slide explicitly names the concentration risk and frames it as both a vulnerability and a cross-sell opportunity.
-3. Payment Mix and Fee Yield: The payment type breakdown with an overlay of fee yield per type, making it clear that shifting clients toward virtual or charge products would improve fee income without increasing spend volume.
-4. Competitive Positioning: A simplified side-by-side fee comparison showing where Citi leads and where there is a gap, informing potential product or pricing adjustments.
-5. Recommendations: Three of them:
-   - Diversify the client base: prioritise onboarding mid-tier franchise clients to reduce reliance on the top-three accounts.
-   - Promote virtual card adoption: run a targeted campaign for existing clients to migrate routine purchases to virtual cards, improving fee yield.
-   - Review the foreign transaction fee: consider a rate reduction for high-spend clients to close the competitive gap and support clients with international operations (directly relevant to Joe).
-
-Formatting decisions: charts were sized and positioned so they read clearly at a glance, slide titles were written as conclusions rather than topic labels (e.g. "Top 3 clients represent 58% of portfolio spend" rather than "Client Breakdown"), and no slide exceeds five bullet points.
-
-#### Result
-A five-slide presentation that senior leadership can act on in one meeting. It covers the portfolio, the risks, the opportunities and three immediate steps, and it draws directly on the Task 3 data and the Task 2 product thinking.
-
-Output file: `Task_4_Leadership_Insights/output/Yoyo_Card_Leadership_Insights_Final.pptx`
-
-## Skills used
-
-| Skill Area | How It Was Applied |
-|---|---|
-| Client discovery | Structured questionnaire design; translating business context into targeted questions |
-| Product thinking | Mapping pain points to product features; building a business case narrative |
-| Financial modelling | Dynamic, parameter-driven fee calculations; scenario sensitivity |
-| Data analysis | Aggregation and summarisation of 5,000 transactions; identifying concentration and mix patterns |
-| Data visualisation | Chart selection and design for different audiences (client vs. leadership) |
-| Executive communication | Slide decks written for decision-makers; conclusion-first titles; no unnecessary detail |
-| Assumption documentation | Clearly scoping what is known, estimated, and out of scope at every stage |
-
-## Limitations and scope
-
-This is a structured learning simulation with clear boundaries:
-
-- All data is synthetic. The 5,000-row transaction file and all client details were provided by the Forage programme. They do not represent real Citi clients, actual transaction volumes, or live revenue figures.
-- The FranchiseFlex card is illustrative. The product concept, its features, pricing, and promotional offer were designed to satisfy the case requirements. They are not a real Citi product.
-- No advanced modelling. The analysis relies on aggregation, pivot-style summaries, and charting, which is appropriate for the scope of the exercise. Forecasting, regression, or ML-based approaches were not within scope.
-- Single data source. In a real engagement, the recommendations would be validated against additional data (client interviews, market benchmarks, internal pricing databases). Here they are grounded in the provided dataset and case prompts only.
-- No live systems. Nothing in this repository connects to any Citi platform, API, or internal system.
-
-## Repository structure
-
-```
-theforage-citi-services/
-├── README.md
-├── Task_1_Client_Discovery/
-│   ├── input/
-│   │   ├── Task 1 - Tips on asking questions_.pdf    ← programme guidance
-│   │   └── Task_1-Email Template.docx                ← starting template
-│   └── output/
-│       ├── Questionnaire_Email_to_Joe.docx           ← final deliverable
-│       └── Questionnaire_Email_to_Joe.pdf
-├── Task_2_Card_Pitch/
-│   ├── input/
-│   │   ├── Citi - TTS - Task 2 - Template.pptx      ← slide template
-│   │   └── Task_2-Customer Finding_.pdf              ← client profile brief
-│   └── output/
-│       └── Citi_FranchiseFlex_Commercial_Card_Pitch.pptx
-├── Task_3_Fee_Analysis/
-│   ├── input/
-│   │   ├── Task_3-Raw Data.xlsx                      ← 5,000-row transaction file
-│   │   └── Task_3-Model Solution_.xlsx               ← reference model
-│   └── output/
-│       └── Citi_Commercial_Card_Fee_Analysis.xlsx    ← fee model + charts
-└── Task_4_Leadership_Insights/
-    ├── input/
-    │   └── Citi TTS - Task 4 - Slides Template.pptx
-    └── output/
-        └── Yoyo_Card_Leadership_Insights_Final.pptx
-```
-
-## Conclusion
-
-This case study follows an analyst workflow from the first client conversation to a leadership presentation. Each task feeds the next: the discovery questionnaire shapes the product concept, the product concept sets what the fee model needs to prove, and the fee model's findings drive the leadership recommendations.
-
-The main takeaway is that portfolio health depends on more than total spend. The data showed client concentration, an underused payment type with a better fee profile and a pricing gap on foreign transactions. All three are easy to miss when looking only at top-line revenue. Presenting them to senior leadership in an actionable form, without burying them in spreadsheet detail, was the core skill the programme tested.
-
-The exercise also reinforced three habits: document assumptions explicitly, keep models transparent enough for someone else to audit, and connect every finding back to a business decision. A well-built Excel model that no one can interpret is no better than a rough estimate on a whiteboard.
-
-The project shows that I can take an analytical engagement from understanding the client to designing a solution, modelling the financials and communicating the results. I am happy to walk through any part of the work in an interview.
-
-Completed May 2026 · Citi Forage Virtual Experience Program, Treasury and Trade Solutions, Commercial Card Track
+<a href="../citi-finance"><img src="../images/button_prev_citi_fin.svg" height="42" alt="Previous: Citi, finance"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../goldman-sachs-controllers"><img src="../images/button_next_gs_pwm.svg" height="42" alt="Next: Goldman Sachs, PWM"></a>

@@ -1,106 +1,46 @@
-# Goldman Sachs Operations Virtual Experience Program
+<h1><picture><source media="(max-width: 640px)" srcset="../images/banner_gs_ops_mobile.svg"><img src="../images/banner_gs_ops.svg" width="100%" alt="Goldman Sachs Operations: Semester budget and fund valuation Balanced budget, and NAV for two share classes. Value per $10,000 invested, $: Class A 12,121, Class C 11,469. West Street Fund, two share classes."></picture></h1>
 
-## Table of contents
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-operations%2Ftask2%2Foutput%2FWest_Street_Fund_Data_Completed.xlsx"><img src="../images/button_excel_fund_nav.svg" height="42" alt="Fund NAV (Excel)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-operations%2Ftask1%2Foutput%2FMy_Semester_Budget.xlsx"><img src="../images/button_excel_semester_budget.svg" height="42" alt="Semester budget (Excel)"></a>
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-operations%2Fdocs%2FGoldman_Sachs_Virtual_Experience_Summary.docx"><img src="../images/button_word_summary.svg" height="42" alt="Summary (Word)"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
 
-- [Overview](#overview)
-- [Task 1: Controllers division, semester budget exercise](#task-1-controllers-division-semester-budget-exercise)
-  - [What you'll learn](#what-youll-learn)
-  - [What you'll do](#what-youll-do)
-  - [Deliverables](#deliverables)
-- [Task 2: Asset & wealth management, fund NAV calculation](#task-2-asset--wealth-management-fund-nav-calculation)
-  - [What you'll learn](#what-youll-learn-1)
-  - [What you'll do](#what-youll-do-1)
-  - [Deliverables](#deliverables-1)
-- [Repository structure](#repository-structure)
-- [How to use this repository](#how-to-use-this-repository)
-- [Author](#author)
+Two exercises on budgeting and fund accounting. The first is a budget for a student, as the Controllers team would do it. The second is the value of an investment fund, called NAV.
 
-## Overview
-This repository contains the deliverables from the Goldman Sachs Operations Virtual Experience Program, focusing on two key areas within the firm:
+The budget ends at zero, and $10,000 in the fund is worth $12,121 in Class A and $11,469 in Class C.
 
-- Part 1, Controllers division: financial management, budgeting and the role of Controllers in regulatory compliance and risk management.
-- Part 2, Asset and Wealth Management (AWM): Net Asset Value (NAV) calculation, financial reporting accuracy and fund valuation.
+<picture><source media="(max-width: 640px)" srcset="../images/chart_gs_ops_mobile.svg"><img src="../images/chart_gs_ops.svg" width="100%" alt="Semester expenses by category. One semester, $15,450 in total. Home and school: 12,490; Daily living: 970; Health: 880; Transport: 650; Entertainment: 460. Income is also $15,450, so the plan ends at exactly zero."></picture>
 
-The program simulates tasks that analysts perform at Goldman Sachs. It stresses attention to detail and accurate financial reporting.
+## What I did
 
-## Task 1: Controllers division, semester budget exercise
+<picture><source media="(max-width: 640px)" srcset="../images/task_gs_ops_1_mobile.svg"><img src="../images/task_gs_ops_1.svg" width="100%" alt="Task 1. Budget for a semester. $15,450 in and $15,450 out, by category."></picture>
 
-### What you'll learn
-- The structure and key functions of Controllers at Goldman Sachs
-- Key concepts, definitions, and regulatory frameworks (e.g., financial reporting standards, compliance requirements)
-- Practical applications for financial analysts in personal and professional contexts
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-operations%2Ftask1%2Foutput%2FMy_Semester_Budget.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="task1/output/My_Semester_Budget.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-### What you'll do
-- Develop an understanding of the Analyst role within Controllers
-- Apply key financial management skills (budgeting, expense tracking, resource allocation) to everyday life as a student
-- Create a balanced personal semester budget, mirroring the financial oversight performed by Controllers
+<picture><source media="(max-width: 640px)" srcset="../images/task_gs_ops_2_mobile.svg"><img src="../images/task_gs_ops_2.svg" width="100%" alt="Task 2. Value of a fund. NAV for two share classes, all with formulas."></picture>
 
-### Deliverables
-- Input: `task1/input/Task 1_Semester Budget.xlsx`, a blank template with income and expense categories for one semester
-- Output: `task1/output/My_Semester_Budget.xlsx`, a balanced budget with $15,450 of total income equal to total expenses, including:
-  - Detailed income sources (salary, parents, loans, scholarships, grants, savings)
-  - Categorized expenses (Home & School, Transportation, Daily Living, Entertainment, Health)
-  - Formulas for automatic totals and variance tracking
-  - Planning notes for ongoing expense monitoring using apps like Mint or YNAB
-  - Formatting: blue input text, currency formatting and the Aptos Narrow font
+<a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoumyakantabera%2Ftheforage%2Fmain%2Fgoldman-sachs-operations%2Ftask2%2Foutput%2FWest_Street_Fund_Data_Completed.xlsx"><img src="../images/button_view_excel_excel.svg" height="37" alt="Excel: view online"></a> <a href="task2/output/West_Street_Fund_Data_Completed.xlsx?raw=true"><img src="../images/button_download.svg" height="37" alt="Download Excel"></a>
 
-Skills used: financial planning, variance analysis, formula-driven spreadsheets and personal resource allocation. These carry over to Controller work such as budget versus actual reporting and regulatory compliance.
+## How the NAV is built
 
-## Task 2: Asset & wealth management, fund NAV calculation
+For each $10,000 invested:
 
-### What you'll learn
-- Analytical skills for calculating Net Asset Value (NAV) for funds
-- Why accurate reporting and valuation matter within Asset and Wealth Management (AWM)
-- Regulatory and compliance considerations in fund valuation
+<picture><source media="(max-width: 640px)" srcset="../images/table_gs_ops_1_mobile.svg"><img src="../images/table_gs_ops_1.svg" width="100%" alt=", Class A, Class C; Contributions, 9,150, 9,150; Net income, 5,020, 4,187; Total assets, 14,170, 13,337; Distributions, 2,049, 2,049; Management fees paid, 0, -181; Total liabilities, 2,049, 1,868; NAV, 12,121, 11,469"></picture>
 
-### What you'll do
-- Analyze provided financial data for the West Street Fund (Class A and Class C shares)
-- Calculate History-to-Date amounts and Per-Unit (NAV) values
-- Compute Total Assets, Total Liabilities and Net Asset Value, checking accuracy along the way
-- Apply the unitization method used for investor reporting ($10,000 benchmark commitment)
+Class C pays management fees and earns less, so its value is lower.
 
-### Deliverables
-- Input: `task2/input/West Street Fund Data (11.7).xlsx`, raw fund data with opening balances and quarter-to-date activity for contributions, distributions, management fees and net income
-- Output: `task2/output/West_Street_Fund_Data_Completed.xlsx`, the completed workbook, with:
-  - History-to-Date formulas (Opening + QTD)
-  - Unitized Per-Unit values using formula: `(History-to-Date / 100,000 shares) × $10,000`
-  - Total Assets = Contributions Per Unit + Net Income Per Unit
-  - Total Liabilities = Distributions Per Unit - Management Fees Paid Per Unit
-  - NAV (Net Asset Value) = Total Assets Per Unit minus Total Liabilities Per Unit
-    - Class A NAV: $12,121
-    - Class C NAV: $11,469
-  - 24 Excel formulas, all live and error-free
-  - Formatting that follows Goldman Sachs modeling conventions
+## Notes
 
-Skills used: NAV computation, fund accounting, data validation and formula-based financial modeling, all central to AWM valuation and reporting.
+- I follow the method of the exercise, which takes the fees already paid away from the liabilities.
+- The data is only for practice.
 
-## Repository structure
-```
-Goldman_Sachs_Virtual_Experience/
-├── README.md
-├── docs/
-│   └── Goldman_Sachs_Virtual_Experience_Summary.docx
-├── task1/
-│   ├── input/
-│   │   └── Task 1_Semester Budget.xlsx
-│   └── output/
-│       └── My_Semester_Budget.xlsx
-└── task2/
-    ├── input/
-    │   └── West Street Fund Data (11.7).xlsx
-    └── output/
-        └── West_Street_Fund_Data_Completed.xlsx
-```
+**Skills:** budgeting, fund accounting, Excel formulas, attention to detail<br>
+**Done:** April 2026, on [The Forage](https://www.theforage.com/)
 
-## How to use this repository
-1. Clone or download the repository.
-2. Review the README for context on each task.
-3. Open the input files to understand the starting data/templates.
-4. Examine the output files to see completed work with formulas and results.
-5. Open the summary document in `docs/` for a consolidated report.
-6. (Optional) Re-run calculations in Excel to verify formulas update dynamically.
+This is a practice case. The client story and the data come from the simulation, and it is not real work for Goldman Sachs.
 
-## Author
-Completed as part of Goldman Sachs Operations Virtual Experience Program, April 2026
+---
 
-Note: This is a simulated educational exercise. All data and calculations are for learning purposes only.
+<a href="../goldman-sachs-controllers"><img src="../images/button_prev_gs_pwm.svg" height="42" alt="Previous: Goldman Sachs, PWM"></a>
+<a href="../README.md"><img src="../images/button_all.svg" height="42" alt="All 13 programs"></a>
+<a href="../goldman-sachs-risk"><img src="../images/button_next_gs_risk.svg" height="42" alt="Next: Goldman Sachs, risk"></a>
